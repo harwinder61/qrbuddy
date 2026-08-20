@@ -1,0 +1,2 @@
+import type { MetadataRoute } from 'next'; import { modules, useCases } from '@/lib/data';
+export default function sitemap(): MetadataRoute.Sitemap { const base='https://www.intellisiatechnologies.com'; return [{url:base,lastModified:new Date()},{url:`${base}/qrbuddy`,lastModified:new Date()},{url:`${base}/contact`,lastModified:new Date()},{url:`${base}/resources/hospital-operations`,lastModified:new Date()},...modules.map(m=>({url:`${base}/modules/${m.slug}`,lastModified:new Date()})),...useCases.map(u=>({url:`${base}/use-cases/${u.slug}`,lastModified:new Date()}))]; }

@@ -1,0 +1,26 @@
+# Intellisia Technologies
+
+Intellisia Technologies builds operational software for hospitals.
+
+## Qrbuddy
+Qrbuddy is positioned as a hospital operational excellence platform and digital operating layer. It connects people, processes, assets, SOPs, audits and compliance into measurable workflows.
+
+Core operating model: Request -> Assign -> Execute -> Verify -> Improve.
+
+## Nine operational capabilities
+1. Helpdesk Management
+2. Checklist Management
+3. Asset Management
+4. Feedback Management
+5. Audit Management
+6. Gatepass Management
+7. F&B Order Management
+8. Compliance Management
+9. Legal Case Management
+
+Shared foundation: ownership, workflow, SLA/TAT, evidence, escalation and analytics.
+
+## Management Command Centre
+The management view covers service, people, assets, quality, risk and operations.
+
+Source: Qrbuddy Hospital Pitch Deck supplied for the Intellisia website project.
