@@ -333,7 +333,7 @@ export default function FAQPage() {
 /* FAQ JSON-LD                                                                */
 /* -------------------------------------------------------------------------- */
 
-export function FAQSchema() {
+function FAQSchema() {
   return (
     <script
       type="application/ld+json"
