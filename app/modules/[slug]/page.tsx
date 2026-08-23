@@ -10,7 +10,7 @@ import {
 
 import { modules } from "@/lib/data";
 import { CTA } from "@/components/CTA";
-import { JsonLd } from "@/components/JsonLd";
+
 
 export function generateStaticParams() {
   return modules.map((m) => ({
