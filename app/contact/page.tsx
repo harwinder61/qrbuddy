@@ -2,613 +2,378 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
-  Building2,
   CheckCircle2,
   Clock3,
   Mail,
-  MessageSquare,
+  MapPin,
+  MessageCircle,
   Phone,
-  ShieldCheck,
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Contact Us | Intellisia Technologies",
+  title: "Contact Us",
   description:
-    "Contact Intellisia Technologies to explore Qrbuddy, hospital operational excellence, workflows, compliance, asset management and service operations.",
+    "Contact Intellisia Technologies to learn how Qrbuddy can help your organization manage workflows, requests, assets, compliance, feedback and operational performance.",
   keywords: [
     "contact Intellisia Technologies",
     "Qrbuddy demo",
-    "Qrbuddy walkthrough",
-    "hospital operations software demo",
-    "hospital workflow software",
-    "hospital operational excellence",
+    "Qrbuddy contact",
+    "Qrbuddy software demo",
+    "operational management software",
+    "workflow management software",
+    "business operations software",
   ],
   alternates: {
     canonical: "/contact",
   },
   openGraph: {
-    title: "Contact Intellisia Technologies | Request a Qrbuddy Walkthrough",
+    title: "Contact Intellisia Technologies | Qrbuddy",
     description:
-      "Talk to Intellisia Technologies about improving hospital operational excellence with Qrbuddy.",
+      "Talk to our team about using Qrbuddy to create a more connected and measurable operating model.",
     type: "website",
   },
 };
 
-const reasons = [
-  {
-    icon: Building2,
-    title: "Hospital operations",
-    description:
-      "Discuss how Qrbuddy can support your hospital's operational workflows.",
-  },
-  {
-    icon: MessageSquare,
-    title: "Product walkthrough",
-    description:
-      "See how the Qrbuddy platform connects requests, SOPs, assets, audits and compliance.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Operational challenges",
-    description:
-      "Talk through your current processes, gaps and areas where greater visibility is needed.",
-  },
+const benefits = [
+  "Understand how Qrbuddy fits your workflows",
+  "Identify the right modules for your organization",
+  "Explore department and multi-location use cases",
+  "Discuss implementation and customization",
 ];
 
 export default function ContactPage() {
   return (
-    <main className="bg-white">
-
-      {/* ================================================================ */}
+    <main>
       {/* HERO */}
-      {/* ================================================================ */}
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#f5faff] via-[#f8fbfd] to-white py-14 md:py-[82px]">
+        <div className="absolute left-1/2 top-[-180px] h-[450px] w-[800px] -translate-x-1/2 rounded-full bg-[#dcecff]/50 blur-3xl" />
 
-      <section className="relative overflow-hidden border-b border-slate-100 bg-[#f6f9fc]">
+        <div className="relative mx-auto w-[calc(100%-28px)] max-w-[1180px] md:w-[calc(100%-40px)]">
+          <div className="mb-8 text-[13px] text-[#738495]">
+            <Link
+              href="/"
+              className="transition hover:text-[#155eef]"
+            >
+              Home
+            </Link>{" "}
+            / Contact
+          </div>
 
-        <div className="absolute -left-32 top-0 h-80 w-80 rounded-full bg-blue-100/50 blur-3xl" />
+          <div className="mx-auto max-w-[850px] text-center">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#cfe0ee] bg-white px-3.5 py-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#15519d] shadow-sm">
+              <MessageCircle size={14} />
+              Let's talk
+            </span>
 
-        <div className="absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-cyan-100/40 blur-3xl" />
-
-        <div className="relative mx-auto max-w-[1200px] px-5 pb-16 pt-16 sm:px-8 lg:px-10 lg:pb-20 lg:pt-20">
-
-          <div className="mx-auto max-w-3xl text-center">
-
-            <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white px-4 py-2 text-[11px] font-bold uppercase tracking-[0.14em] text-blue-600 shadow-sm">
-              <span className="h-1.5 w-1.5 rounded-full bg-blue-600" />
-              Contact Intellisia
-            </div>
-
-            <h1 className="mt-7 text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-[#0b1b2b] sm:text-5xl lg:text-6xl">
-              Let's improve your
-              <span className="block text-blue-600">
-                hospital operations.
-              </span>
+            <h1 className="mt-6 text-[clamp(42px,6vw,68px)] font-extrabold leading-[1.03] tracking-[-0.045em] text-[#0b1b2b]">
+              Let's make your operations{" "}
+              <span className="text-[#155eef]">work better.</span>
             </h1>
 
-            <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-[#5d6e7f] sm:text-lg">
-              Tell us about your hospital, your operational challenges and
-              what you want to improve. Our team can walk you through how
-              Qrbuddy can fit into your operational environment.
+            <p className="mx-auto mt-6 max-w-[720px] text-[16px] leading-[1.8] text-[#607083] md:text-[18px]">
+              Tell us what your organization is trying to improve. We'll
+              show you how Qrbuddy can connect your workflows, teams,
+              accountability and operational performance.
             </p>
-
           </div>
-
         </div>
-
       </section>
 
-
-      {/* ================================================================ */}
-      {/* CONTACT + FORM */}
-      {/* ================================================================ */}
-
-      <section className="mx-auto max-w-[1200px] px-5 py-16 sm:px-8 lg:px-10 lg:py-24">
-
-        <div className="grid gap-12 lg:grid-cols-[0.72fr_1.28fr] lg:items-start">
-
-          {/* ============================================================ */}
-          {/* LEFT CONTENT */}
-          {/* ============================================================ */}
-
+      {/* CONTACT AREA */}
+      <section className="bg-white py-[68px] md:py-[96px]">
+        <div className="mx-auto grid w-[calc(100%-28px)] max-w-[1180px] gap-10 md:w-[calc(100%-40px)] lg:grid-cols-[0.85fr_1.15fr] lg:gap-[70px]">
+          {/* LEFT */}
           <div>
-
-            <div className="text-[11px] font-bold uppercase tracking-[0.16em] text-blue-600">
+            <span className="inline-flex rounded-full border border-[#cfe0ee] bg-[#f5faff] px-3 py-2 text-[11px] font-bold uppercase tracking-[0.08em] text-[#15519d]">
               Start a conversation
-            </div>
+            </span>
 
-            <h2 className="mt-4 text-3xl font-extrabold leading-[1.08] tracking-[-0.035em] text-[#0b1b2b] sm:text-4xl">
-              Tell us what you are trying to solve.
+            <h2 className="mt-5 text-[clamp(32px,4vw,48px)] font-extrabold leading-[1.08] tracking-[-0.035em] text-[#0b1b2b]">
+              Tell us what you're looking to improve.
             </h2>
 
-            <p className="mt-5 text-sm leading-7 text-slate-500 sm:text-base">
-              Whether you are evaluating hospital operations software,
-              improving SOP execution, managing service requests or looking
-              for better operational visibility, we'd like to understand your
-              requirements.
+            <p className="mt-5 text-[16px] leading-[1.8] text-[#607083]">
+              Whether you're looking to streamline service requests,
+              standardize workflows, improve accountability, manage assets
+              or bring operational data together, our team can help you
+              explore the right approach.
             </p>
 
-
-            {/* Contact points */}
+            {/* Contact cards */}
             <div className="mt-8 space-y-3">
-
-              <ContactPoint
-                icon={MessageSquare}
-                title="Request a walkthrough"
-                description="See Qrbuddy in the context of hospital operations."
-              />
-
-              <ContactPoint
-                icon={Building2}
-                title="Discuss your requirements"
-                description="Share the operational areas you want to improve."
-              />
-
-              <ContactPoint
-                icon={Clock3}
-                title="Plan your next step"
-                description="Discuss the right starting point for your organization."
-              />
-
-            </div>
-
-
-            {/* Trust */}
-            <div className="mt-8 rounded-2xl border border-blue-100 bg-blue-50/60 p-5">
-
-              <div className="flex gap-3">
-
-                <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-blue-600" />
+              <a
+                href="mailto:info@intellisiatechnologies.com"
+                className="group flex items-center gap-4 rounded-2xl border border-[#dce6ee] bg-[#f8fbfd] p-4 transition duration-300 hover:-translate-y-0.5 hover:border-[#c5d8e8] hover:bg-white hover:shadow-[0_10px_30px_rgba(16,45,70,0.06)]"
+              >
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#eaf3ff] text-[#155eef]">
+                  <Mail size={19} />
+                </span>
 
                 <div>
-
-                  <p className="text-sm font-bold text-[#0b1b2b]">
-                    Your enquiry stays focused on your requirements.
+                  <p className="text-xs font-bold uppercase tracking-[0.08em] text-[#8493a0]">
+                    Email
                   </p>
-
-                  <p className="mt-1 text-xs leading-5 text-slate-500">
-                    Share only the information needed for the Intellisia team
-                    to understand your requirement and respond appropriately.
+                  <p className="mt-1 text-sm font-bold text-[#0b1b2b]">
+                    info@intellisiatechnologies.com
                   </p>
-
                 </div>
 
-              </div>
+                <ArrowRight
+                  size={17}
+                  className="ml-auto text-[#9aa8b4] transition group-hover:translate-x-1 group-hover:text-[#155eef]"
+                />
+              </a>
 
+              <a
+                href="tel:+917210000700"
+                className="group flex items-center gap-4 rounded-2xl border border-[#dce6ee] bg-[#f8fbfd] p-4 transition duration-300 hover:-translate-y-0.5 hover:border-[#c5d8e8] hover:bg-white hover:shadow-[0_10px_30px_rgba(16,45,70,0.06)]"
+              >
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#eaf8f3] text-[#0c9766]">
+                  <Phone size={19} />
+                </span>
+
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-[0.08em] text-[#8493a0]">
+                    Phone
+                  </p>
+                  <p className="mt-1 text-sm font-bold text-[#0b1b2b]">
+                    +91 72100 00700
+                  </p>
+                </div>
+
+                <ArrowRight
+                  size={17}
+                  className="ml-auto text-[#9aa8b4] transition group-hover:translate-x-1 group-hover:text-[#0c9766]"
+                />
+              </a>
+
+              <div className="flex items-center gap-4 rounded-2xl border border-[#dce6ee] bg-[#f8fbfd] p-4">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#fff6e8] text-[#d88719]">
+                  <Clock3 size={19} />
+                </span>
+
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-[0.08em] text-[#8493a0]">
+                    Response
+                  </p>
+                  <p className="mt-1 text-sm font-bold text-[#0b1b2b]">
+                    We'll get back to you as soon as possible.
+                  </p>
+                </div>
+              </div>
             </div>
 
+            {/* Why talk to us */}
+            <div className="mt-9 border-t border-[#e4ebf0] pt-7">
+              <h3 className="text-sm font-extrabold uppercase tracking-[0.08em] text-[#0b1b2b]">
+                What we'll discuss
+              </h3>
+
+              <div className="mt-4 space-y-3">
+                {benefits.map((benefit) => (
+                  <div
+                    key={benefit}
+                    className="flex items-start gap-3"
+                  >
+                    <CheckCircle2
+                      size={17}
+                      className="mt-0.5 shrink-0 text-[#0c9766]"
+                    />
+
+                    <span className="text-sm leading-6 text-[#607083]">
+                      {benefit}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
 
-
-          {/* ============================================================ */}
           {/* FORM */}
-          {/* ============================================================ */}
-
-          <div className="rounded-[26px] border border-slate-200 bg-white p-5 shadow-[0_20px_60px_rgba(15,23,42,0.08)] sm:p-8">
-
+          <div className="rounded-[28px] border border-[#dce6ee] bg-white p-6 shadow-[0_18px_55px_rgba(16,45,70,0.08)] md:p-8 lg:p-9">
             <div className="mb-7">
+              <h2 className="text-[25px] font-extrabold tracking-[-0.025em] text-[#0b1b2b]">
+                Request a walkthrough
+              </h2>
 
-              <div className="flex items-center justify-between">
-
-                <div>
-
-                  <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-blue-600">
-                    Get in touch
-                  </p>
-
-                  <h2 className="mt-2 text-2xl font-extrabold tracking-[-0.025em] text-[#0b1b2b]">
-                    Request a Qrbuddy walkthrough
-                  </h2>
-
-                </div>
-
-                <div className="hidden h-10 w-10 items-center justify-center rounded-xl bg-blue-50 text-blue-600 sm:flex">
-                  <ArrowRight className="h-5 w-5" />
-                </div>
-
-              </div>
-
-              <p className="mt-2 text-sm leading-6 text-slate-500">
-                Complete the form and tell us a little about your
-                requirements.
+              <p className="mt-2 text-sm leading-6 text-[#738495]">
+                Share a few details and our team will get in touch.
               </p>
-
             </div>
 
-
             <form className="space-y-5">
-
-              {/* Name + Company */}
               <div className="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label
+                    htmlFor="name"
+                    className="mb-2 block text-xs font-bold text-[#34495a]"
+                  >
+                    Full name
+                  </label>
 
-                <FormField
-                  label="Full name"
-                  name="name"
-                  type="text"
-                  placeholder="Your name"
-                  required
-                />
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    placeholder="Your name"
+                    required
+                    className="h-12 w-full rounded-xl border border-[#d7e2e9] bg-[#fbfdfe] px-4 text-sm text-[#0b1b2b] outline-none transition placeholder:text-[#a0adb8] focus:border-[#155eef] focus:bg-white focus:ring-4 focus:ring-[#155eef]/10"
+                  />
+                </div>
 
-                <FormField
-                  label="Organization"
-                  name="organization"
-                  type="text"
-                  placeholder="Hospital / organization"
-                  required
-                />
+                <div>
+                  <label
+                    htmlFor="company"
+                    className="mb-2 block text-xs font-bold text-[#34495a]"
+                  >
+                    Organization
+                  </label>
 
+                  <input
+                    id="company"
+                    name="company"
+                    type="text"
+                    placeholder="Organization name"
+                    required
+                    className="h-12 w-full rounded-xl border border-[#d7e2e9] bg-[#fbfdfe] px-4 text-sm text-[#0b1b2b] outline-none transition placeholder:text-[#a0adb8] focus:border-[#155eef] focus:bg-white focus:ring-4 focus:ring-[#155eef]/10"
+                  />
+                </div>
               </div>
 
-
-              {/* Email + Phone */}
               <div className="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label
+                    htmlFor="email"
+                    className="mb-2 block text-xs font-bold text-[#34495a]"
+                  >
+                    Work email
+                  </label>
 
-                <FormField
-                  label="Work email"
-                  name="email"
-                  type="email"
-                  placeholder="you@organization.com"
-                  required
-                />
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="you@company.com"
+                    required
+                    className="h-12 w-full rounded-xl border border-[#d7e2e9] bg-[#fbfdfe] px-4 text-sm text-[#0b1b2b] outline-none transition placeholder:text-[#a0adb8] focus:border-[#155eef] focus:bg-white focus:ring-4 focus:ring-[#155eef]/10"
+                  />
+                </div>
 
-                <FormField
-                  label="Phone"
-                  name="phone"
-                  type="tel"
-                  placeholder="+91"
-                />
+                <div>
+                  <label
+                    htmlFor="phone"
+                    className="mb-2 block text-xs font-bold text-[#34495a]"
+                  >
+                    Phone
+                  </label>
 
+                  <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    placeholder="+91"
+                    className="h-12 w-full rounded-xl border border-[#d7e2e9] bg-[#fbfdfe] px-4 text-sm text-[#0b1b2b] outline-none transition placeholder:text-[#a0adb8] focus:border-[#155eef] focus:bg-white focus:ring-4 focus:ring-[#155eef]/10"
+                  />
+                </div>
               </div>
 
-
-              {/* Role */}
               <div>
-
                 <label
-                  htmlFor="role"
-                  className="mb-2 block text-xs font-bold text-slate-700"
+                  htmlFor="industry"
+                  className="mb-2 block text-xs font-bold text-[#34495a]"
                 >
-                  Your role
+                  Industry
                 </label>
 
                 <select
-                  id="role"
-                  name="role"
-                  className="w-full rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm text-slate-700 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10"
+                  id="industry"
+                  name="industry"
+                  className="h-12 w-full rounded-xl border border-[#d7e2e9] bg-[#fbfdfe] px-4 text-sm text-[#0b1b2b] outline-none transition focus:border-[#155eef] focus:bg-white focus:ring-4 focus:ring-[#155eef]/10"
                   defaultValue=""
                 >
                   <option value="" disabled>
-                    Select your role
+                    Select your industry
                   </option>
-                  <option value="hospital-management">
-                    Hospital Management
+                  <option value="healthcare">Healthcare</option>
+                  <option value="hospitality">Hospitality</option>
+                  <option value="manufacturing">Manufacturing</option>
+                  <option value="education">Education</option>
+                  <option value="retail-services">
+                    Retail & Services
                   </option>
-                  <option value="operations">
-                    Operations
+                  <option value="corporate-enterprise">
+                    Corporate & Enterprise
                   </option>
-                  <option value="administration">
-                    Administration
-                  </option>
-                  <option value="facilities">
-                    Facilities / Engineering
-                  </option>
-                  <option value="quality">
-                    Quality / Compliance
-                  </option>
-                  <option value="it">
-                    IT / Digital
-                  </option>
-                  <option value="other">
-                    Other
-                  </option>
+                  <option value="other">Other</option>
                 </select>
-
               </div>
 
-
-              {/* Requirement */}
               <div>
-
-                <label
-                  htmlFor="requirement"
-                  className="mb-2 block text-xs font-bold text-slate-700"
-                >
-                  What would you like to discuss?
-                </label>
-
-                <select
-                  id="requirement"
-                  name="requirement"
-                  className="w-full rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm text-slate-700 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10"
-                  defaultValue=""
-                >
-                  <option value="" disabled>
-                    Select an area
-                  </option>
-                  <option value="qrbuddy-demo">
-                    Qrbuddy walkthrough
-                  </option>
-                  <option value="hospital-operations">
-                    Hospital operations
-                  </option>
-                  <option value="helpdesk">
-                    Service / Helpdesk
-                  </option>
-                  <option value="sop">
-                    SOP / Checklist management
-                  </option>
-                  <option value="assets">
-                    Asset management
-                  </option>
-                  <option value="audits">
-                    Audits / Quality
-                  </option>
-                  <option value="compliance">
-                    Compliance
-                  </option>
-                  <option value="feedback">
-                    Feedback / Service experience
-                  </option>
-                  <option value="other">
-                    Other
-                  </option>
-                </select>
-
-              </div>
-
-
-              {/* Message */}
-              <div>
-
                 <label
                   htmlFor="message"
-                  className="mb-2 block text-xs font-bold text-slate-700"
+                  className="mb-2 block text-xs font-bold text-[#34495a]"
                 >
-                  Tell us about your requirement
+                  How can we help?
                 </label>
 
                 <textarea
                   id="message"
                   name="message"
                   rows={5}
-                  placeholder="Briefly describe your current process, challenge or what you would like to improve..."
-                  className="w-full resize-none rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm leading-6 text-slate-700 outline-none transition placeholder:text-slate-400 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10"
+                  placeholder="Tell us about your operational challenges or what you'd like to improve..."
+                  required
+                  className="w-full resize-none rounded-xl border border-[#d7e2e9] bg-[#fbfdfe] px-4 py-3.5 text-sm leading-6 text-[#0b1b2b] outline-none transition placeholder:text-[#a0adb8] focus:border-[#155eef] focus:bg-white focus:ring-4 focus:ring-[#155eef]/10"
                 />
-
               </div>
 
-
-              {/* Consent */}
-              <label className="flex cursor-pointer items-start gap-3">
-
-                <input
-                  type="checkbox"
-                  name="consent"
-                  className="mt-1 h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500"
-                  required
-                />
-
-                <span className="text-xs leading-5 text-slate-500">
-                  I agree to be contacted regarding my enquiry and understand
-                  that the information submitted will be used to respond to
-                  my request.
-                </span>
-
-              </label>
-
-
-              {/* Submit */}
               <button
                 type="submit"
-                className="group flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 px-6 py-4 text-sm font-bold text-white shadow-[0_10px_25px_rgba(37,99,235,0.18)] transition hover:bg-blue-700"
+                className="flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#155eef] px-5 text-sm font-bold text-white shadow-[0_10px_25px_rgba(21,94,239,0.2)] transition duration-300 hover:-translate-y-0.5 hover:bg-[#0f52d6]"
               >
                 Request a walkthrough
-
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                <ArrowRight size={16} />
               </button>
 
-
-              <p className="text-center text-[10px] leading-5 text-slate-400">
-                Typically used for product enquiries, demonstrations and
-                operational discussions.
-              </p>
-
-            </form>
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-      {/* ================================================================ */}
-      {/* WHY CONTACT */}
-      {/* ================================================================ */}
-
-      <section className="border-y border-slate-100 bg-[#f6f9fc]">
-
-        <div className="mx-auto max-w-[1200px] px-5 py-20 sm:px-8 lg:px-10 lg:py-24">
-
-          <div className="mx-auto max-w-3xl text-center">
-
-            <div className="text-[11px] font-bold uppercase tracking-[0.16em] text-blue-600">
-              What can we discuss?
-            </div>
-
-            <h2 className="mt-4 text-3xl font-extrabold tracking-[-0.035em] text-[#0b1b2b] sm:text-4xl">
-              Start with the operational challenge.
-            </h2>
-
-            <p className="mt-5 text-base leading-7 text-slate-600">
-              You don't need to know which module you need before contacting
-              us. Start by describing the problem you are trying to solve.
-            </p>
-
-          </div>
-
-
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
-
-            {reasons.map((reason) => {
-              const Icon = reason.icon;
-
-              return (
-                <div
-                  key={reason.title}
-                  className="rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_8px_30px_rgba(15,23,42,0.04)]"
+              <p className="text-center text-[11px] leading-5 text-[#8a98a5]">
+                By submitting this form, you agree to our{" "}
+                <Link
+                  href="/privacy-policy"
+                  className="font-semibold text-[#155eef] hover:underline"
                 >
-
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
-                    <Icon className="h-5 w-5" />
-                  </div>
-
-                  <h3 className="mt-6 text-lg font-bold text-[#0b1b2b]">
-                    {reason.title}
-                  </h3>
-
-                  <p className="mt-2 text-sm leading-6 text-slate-500">
-                    {reason.description}
-                  </p>
-
-                </div>
-              );
-            })}
-
+                  Privacy Policy
+                </Link>
+                .
+              </p>
+            </form>
           </div>
-
         </div>
-
       </section>
 
+      {/* OPERATING MODEL CTA */}
+      <section className="bg-[#f6fafc] py-[68px] md:py-[90px]">
+        <div className="mx-auto w-[calc(100%-28px)] max-w-[900px] text-center md:w-[calc(100%-40px)]">
+          <span className="inline-flex rounded-full border border-[#cfe0ee] bg-white px-3 py-2 text-[11px] font-bold uppercase tracking-[0.08em] text-[#15519d]">
+            One operating model
+          </span>
 
-      {/* ================================================================ */}
-      {/* PLATFORM LINKS */}
-      {/* ================================================================ */}
+          <h2 className="mt-5 text-[clamp(34px,5vw,54px)] font-extrabold leading-[1.06] tracking-[-0.04em] text-[#0b1b2b]">
+            From operational complexity to clarity.
+          </h2>
 
-      <section className="mx-auto max-w-[1000px] px-5 py-16 text-center sm:px-8">
-
-        <p className="text-sm text-slate-500">
-          Not ready to contact us yet? Explore the platform first.
-        </p>
-
-        <div className="mt-5 flex flex-wrap justify-center gap-x-7 gap-y-3 text-sm font-bold">
+          <p className="mx-auto mt-4 max-w-[680px] text-[16px] leading-[1.8] text-[#607083]">
+            Qrbuddy helps organizations capture work, assign ownership,
+            execute consistently, verify outcomes and continuously improve.
+          </p>
 
           <Link
             href="/qrbuddy"
-            className="text-blue-600 transition hover:text-blue-700"
+            className="mt-7 inline-flex items-center gap-2 text-sm font-bold text-[#155eef] transition hover:gap-3"
           >
-            Explore Qrbuddy
+            Explore the Qrbuddy platform
+            <ArrowRight size={16} />
           </Link>
-
-          <Link
-            href="/hospital-operations"
-            className="text-blue-600 transition hover:text-blue-700"
-          >
-            Hospital Operations
-          </Link>
-
-          <Link
-            href="/modules"
-            className="text-blue-600 transition hover:text-blue-700"
-          >
-            Explore Modules
-          </Link>
-
-          <Link
-            href="/faq"
-            className="text-blue-600 transition hover:text-blue-700"
-          >
-            FAQ
-          </Link>
-
         </div>
-
       </section>
-
     </main>
-  );
-}
-
-
-/* ====================================================================== */
-/* FORM FIELD                                                              */
-/* ====================================================================== */
-
-function FormField({
-  label,
-  name,
-  type,
-  placeholder,
-  required = false,
-}: {
-  label: string;
-  name: string;
-  type: string;
-  placeholder: string;
-  required?: boolean;
-}) {
-  return (
-    <div>
-
-      <label
-        htmlFor={name}
-        className="mb-2 block text-xs font-bold text-slate-700"
-      >
-        {label}
-
-        {required && (
-          <span className="ml-1 text-blue-600">
-            *
-          </span>
-        )}
-      </label>
-
-      <input
-        id={name}
-        name={name}
-        type={type}
-        placeholder={placeholder}
-        required={required}
-        className="w-full rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm text-slate-700 outline-none transition placeholder:text-slate-400 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10"
-      />
-
-    </div>
-  );
-}
-
-
-/* ====================================================================== */
-/* CONTACT POINT                                                           */
-/* ====================================================================== */
-
-function ContactPoint({
-  icon: Icon,
-  title,
-  description,
-}: {
-  icon: typeof Mail;
-  title: string;
-  description: string;
-}) {
-  return (
-    <div className="flex gap-4 rounded-2xl border border-slate-200 bg-white p-4">
-
-      <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-600">
-        <Icon className="h-4.5 w-4.5" />
-      </div>
-
-      <div>
-
-        <p className="text-sm font-bold text-[#0b1b2b]">
-          {title}
-        </p>
-
-        <p className="mt-1 text-xs leading-5 text-slate-500">
-          {description}
-        </p>
-
-      </div>
-
-    </div>
   );
 }

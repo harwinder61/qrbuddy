@@ -13,28 +13,47 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.intellisiatechnologies.com"),
+
   title: {
-    default: "Intellisia Technologies | Hospital Operational Excellence",
-    template: "%s | Intellisia Technologies",
+    default:
+      "Qrbuddy | Operational Workflow & Management Platform",
+    template: "%s | Qrbuddy by Intellisia",
   },
+
   description:
-    "Intellisia Technologies builds operational software for hospitals. Qrbuddy connects service requests, SOPs, assets, audits, feedback and compliance into measurable workflows.",
+    "Qrbuddy is an operational control platform that helps organizations manage requests, workflows, SOPs, assets, audits, feedback, compliance and approvals in one system.",
+
   keywords: [
-    "hospital operations software",
-    "hospital workflow management",
-    "hospital SOP management",
-    "hospital helpdesk software",
-    "hospital asset management",
-    "hospital compliance software",
+    "operations management software",
+    "workflow management software",
+    "operational workflow platform",
+    "business operations software",
+    "service request management",
+    "SOP management software",
+    "task management for operations",
+    "asset management software",
+    "audit management software",
+    "compliance management software",
+    "facility management software",
+    "operational excellence software",
     "Qrbuddy",
+    "Intellisia Technologies",
   ],
+
   openGraph: {
-    title: "Intellisia Technologies | Hospital Operational Excellence",
+    title:
+      "Qrbuddy | Operational Workflow & Management Platform",
+
     description:
-      "Turn complex hospital operations into simple, SOP-driven, measurable workflows.",
+      "Turn operational complexity into accountable execution with Qrbuddy.",
+
     type: "website",
   },
-  robots: { index: true, follow: true },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({

@@ -1,21 +1,26 @@
 import type { Metadata } from "next";
-import { ArrowRight, CheckCircle2, HelpCircle, ShieldCheck } from "lucide-react";
 import Link from "next/link";
-import FAQAccordion from "@/components/FAQAccordion";
+import {
+  ArrowRight,
+  CheckCircle2,
+  ChevronDown,
+  HelpCircle,
+  MessageCircle,
+} from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "FAQ | Qrbuddy Hospital Operations Platform",
+  title: "Frequently Asked Questions",
   description:
-    "Find answers about Qrbuddy, Intellisia Technologies' hospital operational excellence platform, including workflows, SOPs, service requests, assets, audits, feedback and compliance.",
+    "Find answers about Qrbuddy, Intellisia Technologies' operational management platform for workflows, requests, assets, compliance, feedback, audits and operational excellence.",
   keywords: [
     "Qrbuddy FAQ",
-    "hospital operations software FAQ",
-    "hospital workflow management software",
-    "hospital service request software",
-    "hospital SOP management",
-    "hospital asset management software",
-    "hospital audit software",
-    "hospital compliance software",
+    "Qrbuddy software",
+    "operational management software FAQ",
+    "workflow management software",
+    "business operations software",
+    "operations management platform",
+    "operational excellence software",
+    "workflow automation platform",
   ],
   alternates: {
     canonical: "/faq",
@@ -23,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Qrbuddy FAQ | Intellisia Technologies",
     description:
-      "Answers to common questions about Qrbuddy and hospital operational excellence.",
+      "Answers to common questions about Qrbuddy, its modules, implementation, industries and operational workflows.",
     type: "website",
   },
 };
@@ -31,326 +36,340 @@ export const metadata: Metadata = {
 const faqGroups = [
   {
     title: "About Qrbuddy",
-    description: "Understand the platform and the operating model behind it.",
+    description:
+      "Understand what Qrbuddy is and how it fits into your organization.",
     questions: [
       {
         question: "What is Qrbuddy?",
         answer:
-          "Qrbuddy is Intellisia Technologies' hospital operational excellence platform. It is designed to connect operational workflows such as service requests, SOP-driven execution, asset management, audits, feedback, compliance and related activities into a measurable operating model.",
-      },
-      {
-        question: "What problem does Qrbuddy solve?",
-        answer:
-          "Qrbuddy addresses operational problems caused by fragmented requests, person-dependent follow-up, unclear ownership, inconsistent execution and limited visibility into what has been completed. The platform brings these activities into structured, accountable workflows.",
-      },
-      {
-        question: "How does Qrbuddy work?",
-        answer:
-          "The Qrbuddy operating model follows five connected stages: Request, Assign, Execute, Verify and Improve. A requirement or exception is captured, routed to the appropriate owner, executed through the relevant workflow, verified with evidence or checks, and then analysed for recurring gaps and improvement opportunities.",
-      },
-      {
-        question: "Is Qrbuddy a hospital information system?",
-        answer:
-          "Qrbuddy is positioned around hospital operational excellence rather than replacing a hospital information system. Its focus is on operational workflows, accountability, execution, evidence, audits, assets, feedback and continuous improvement.",
-      },
-    ],
-  },
-
-  {
-    title: "Modules & Workflows",
-    description: "Explore how the different Qrbuddy capabilities fit together.",
-    questions: [
-      {
-        question: "What modules are available in Qrbuddy?",
-        answer:
-          "Qrbuddy is structured around multiple operational modules covering areas such as service requests, SOPs, assets, audits, feedback, compliance, legal, HR and analytics. The exact configuration can be aligned to the hospital's operational requirements.",
-      },
-      {
-        question: "Can service requests be assigned to specific teams?",
-        answer:
-          "Yes. The operating model is designed around ownership and routing. Requests can be directed to the appropriate owner or team with turnaround expectations such as TAT or SLA, creating clearer accountability for execution.",
-      },
-      {
-        question: "How does Qrbuddy support SOP-driven execution?",
-        answer:
-          "Qrbuddy connects operational activities with defined workflows and SOPs so teams have a structured process to follow rather than relying entirely on person-dependent follow-up.",
-      },
-      {
-        question: "Can Qrbuddy capture evidence of completed work?",
-        answer:
-          "Evidence and verification are part of the Qrbuddy operating model. Workflows can include checks, validation and evidence capture so that completion is more measurable and auditable.",
-      },
-      {
-        question: "Does Qrbuddy provide analytics?",
-        answer:
-          "Analytics are part of the platform's operating model. The objective is to help management identify workload, turnaround performance, recurring gaps, exceptions and operational trends rather than simply recording individual activities.",
-      },
-    ],
-  },
-
-  {
-    title: "Hospital Use Cases",
-    description: "See where Qrbuddy can support hospital operations.",
-    questions: [
-      {
-        question: "Which hospital departments can use Qrbuddy?",
-        answer:
-          "Qrbuddy can support workflows across operational and support functions of a hospital. Depending on the implementation, this can include engineering, housekeeping, security, administration, HR, compliance, quality and other teams responsible for operational execution.",
-      },
-      {
-        question: "Can Qrbuddy be used for facility and engineering requests?",
-        answer:
-          "Yes. Facility and engineering-related requests can be structured around request capture, ownership, turnaround expectations, execution and verification.",
-      },
-      {
-        question: "Can Qrbuddy support housekeeping operations?",
-        answer:
-          "Qrbuddy can be configured for operational workflows such as housekeeping requests, task ownership, SOP-driven execution, checks and verification, depending on the hospital's requirements.",
-      },
-      {
-        question: "Can Qrbuddy support audits and compliance workflows?",
-        answer:
-          "Audits and compliance are part of the Qrbuddy platform structure. The workflow approach is intended to make checks, actions, evidence and follow-up more visible and accountable.",
-      },
-      {
-        question: "Can Qrbuddy support patient or service feedback?",
-        answer:
-          "Feedback is one of the platform's operational areas. Feedback can be incorporated into workflows so that issues and opportunities are not simply collected but can be routed, acted upon and analysed.",
-      },
-    ],
-  },
-
-  {
-    title: "Implementation",
-    description: "Questions about adopting Qrbuddy within a hospital.",
-    questions: [
-      {
-        question: "How is Qrbuddy implemented in a hospital?",
-        answer:
-          "Implementation should begin by understanding the hospital's operational workflows, teams, ownership structures, SOPs and reporting requirements. Qrbuddy can then be configured around the workflows and operational areas that are most important to the organisation.",
-      },
-      {
-        question: "Can Qrbuddy be configured around our existing processes?",
-        answer:
-          "The platform is designed around operational workflows, allowing the implementation approach to be aligned with the hospital's existing processes, responsibilities and requirements.",
-      },
-      {
-        question: "Do we need to implement every module at once?",
-        answer:
-          "Not necessarily. A hospital can prioritise the operational areas that require the greatest improvement and expand the platform as additional workflows are brought into the operating model.",
-      },
-      {
-        question: "How do we determine which workflows should be implemented first?",
-        answer:
-          "A practical starting point is to identify high-volume requests, recurring operational failures, unclear ownership, SLA or TAT issues, audit gaps and workflows that currently depend heavily on manual follow-up. These areas can then be prioritised for structured execution.",
-      },
-    ],
-  },
-
-  {
-    title: "Management & Reporting",
-    description: "Questions for hospital leadership and operational teams.",
-    questions: [
-      {
-        question: "How does Qrbuddy help hospital management?",
-        answer:
-          "Qrbuddy is designed to provide greater visibility into operational execution. Instead of relying only on individual follow-ups, management can use workflow data, ownership, turnaround expectations, evidence and analytics to understand what is happening and where improvement is required.",
-      },
-      {
-        question: "Can management identify recurring operational problems?",
-        answer:
-          "Yes. The Improve stage of the operating model is specifically focused on analysing trends, gaps and recurring failures so that operational issues can be identified and addressed systematically.",
-      },
-      {
-        question: "Does Qrbuddy help with accountability?",
-        answer:
-          "Accountability is a core part of the Qrbuddy model. Requests and tasks can be associated with ownership, turnaround expectations and verification, helping teams move from informal follow-up to structured execution.",
-      },
-    ],
-  },
-
-  {
-    title: "Getting Started",
-    description: "Everything you need to take the next step.",
-    questions: [
-      {
-        question: "How can I see Qrbuddy in action?",
-        answer:
-          "You can request a walkthrough with the Intellisia Technologies team. The walkthrough can focus on the hospital workflows and operational areas that are most relevant to your organisation.",
+          "Qrbuddy is an operational management platform designed to help organizations structure, manage and measure day-to-day work. It connects requests, workflows, SOPs, assets, audits, compliance, feedback and other operational activities through one connected platform.",
       },
       {
         question: "Who is Qrbuddy designed for?",
         answer:
-          "Qrbuddy is designed for hospitals and healthcare organisations looking to improve operational visibility, accountability, workflow execution, evidence, compliance and continuous improvement.",
+          "Qrbuddy is designed for organizations that manage multiple teams, departments, recurring processes, service requests, assets, compliance requirements or operational workflows. It can be adapted to different industries and operating environments.",
       },
       {
-        question: "Can Qrbuddy be evaluated for our hospital before implementation?",
+        question: "Is Qrbuddy only for hospitals?",
         answer:
-          "The best next step is to request a walkthrough and discuss your current operational workflows, pain points and priorities with the Intellisia Technologies team.",
+          "No. Qrbuddy is not limited to healthcare. Its underlying operating model can be configured for healthcare, hospitality, manufacturing, education, retail, services, corporate and enterprise environments, as well as other organizations with structured operational requirements.",
+      },
+      {
+        question: "What problem does Qrbuddy solve?",
+        answer:
+          "Qrbuddy helps reduce operational fragmentation. Instead of relying on disconnected spreadsheets, messages, calls and manual follow-ups, teams can capture work, assign ownership, execute processes, record evidence and analyse performance through a connected system.",
+      },
+    ],
+  },
+  {
+    title: "Platform & Modules",
+    description:
+      "Explore the capabilities that can be connected within Qrbuddy.",
+    questions: [
+      {
+        question: "What modules are available in Qrbuddy?",
+        answer:
+          "Qrbuddy can support multiple operational capabilities including Helpdesk Management, Checklist Management, Asset Management, Feedback Management, Audit Management, Gatepass Management, Order Management, Compliance Management and Legal Case Management.",
+      },
+      {
+        question: "Can different modules work together?",
+        answer:
+          "Yes. The platform is designed around a common operating model, allowing different workflows and operational functions to work together rather than operating as isolated point solutions.",
+      },
+      {
+        question: "Can we use only the modules we need?",
+        answer:
+          "Qrbuddy can be structured around the operational requirements of an organization. This allows organizations to focus on the workflows and capabilities that are most relevant to their current needs while creating scope for broader operational management.",
+      },
+      {
+        question: "Can Qrbuddy handle recurring tasks and checklists?",
+        answer:
+          "Yes. Recurring workflows can be structured around defined processes, assigned ownership, timelines, checks and evidence. This helps teams consistently execute activities that need to happen daily, weekly, monthly or at other defined intervals.",
+      },
+    ],
+  },
+  {
+    title: "Workflows & Operations",
+    description:
+      "See how Qrbuddy turns operational activities into structured workflows.",
+    questions: [
+      {
+        question: "How does a typical Qrbuddy workflow work?",
+        answer:
+          "A typical workflow can follow a simple operating cycle: Capture, Assign, Execute, Verify and Improve. A request or task is captured, routed to the appropriate owner, executed according to the required process, verified through checks or evidence and then analysed for improvement opportunities.",
+      },
+      {
+        question: "Can we define ownership and SLA or TAT?",
+        answer:
+          "Yes. Workflows can be structured around ownership, expected turnaround times and escalation requirements so teams have greater visibility into what needs to be completed and when.",
+      },
+      {
+        question: "Can Qrbuddy track evidence and completion?",
+        answer:
+          "Yes. Relevant workflows can include checks, records and evidence to make execution more visible and easier to review.",
+      },
+      {
+        question: "Can Qrbuddy help identify recurring operational problems?",
+        answer:
+          "Yes. By capturing structured operational data over time, organizations can identify recurring requests, delays, exceptions, failures and other patterns that may require process improvement.",
+      },
+    ],
+  },
+  {
+    title: "Industries",
+    description:
+      "Qrbuddy adapts to different operational environments.",
+    questions: [
+      {
+        question: "Which industries can use Qrbuddy?",
+        answer:
+          "Qrbuddy can be adapted for healthcare, hospitality, manufacturing, education, retail and services, corporate and enterprise organizations, and other industries where teams need structured operational workflows.",
+      },
+      {
+        question: "Can Qrbuddy be customized for our industry?",
+        answer:
+          "Yes. The platform is designed around configurable workflows and operational requirements rather than being restricted to a single industry-specific process.",
+      },
+      {
+        question: "Can Qrbuddy be used across multiple departments?",
+        answer:
+          "Yes. Qrbuddy can support workflows across different departments and functions, helping organizations create a more consistent operating model while maintaining department-specific processes.",
+      },
+      {
+        question: "Can one organization use Qrbuddy across multiple locations?",
+        answer:
+          "Qrbuddy can be structured for organizations operating across multiple teams, departments and locations. The appropriate configuration depends on the organization's workflow, access and reporting requirements.",
+      },
+    ],
+  },
+  {
+    title: "Implementation",
+    description:
+      "Understand how Qrbuddy can be introduced into your organization.",
+    questions: [
+      {
+        question: "How is Qrbuddy implemented?",
+        answer:
+          "Implementation typically starts by understanding the organization's operational processes and priorities. Relevant workflows, ownership structures, modules and reporting requirements can then be configured around those operational needs.",
+      },
+      {
+        question: "Do we need to change our existing processes?",
+        answer:
+          "Not necessarily. Qrbuddy is intended to bring structure and visibility to existing operational processes. During implementation, teams can identify where processes should remain unchanged and where standardization or improvement would create additional value.",
+      },
+      {
+        question: "How quickly can we start?",
+        answer:
+          "The implementation timeline depends on the number of workflows, modules, teams, locations and integrations involved. A walkthrough with the Intellisia team can help determine an appropriate implementation approach.",
+      },
+      {
+        question: "Can our team receive training?",
+        answer:
+          "Implementation can include guidance for relevant users and teams so that the platform can be adopted effectively within the organization's operating environment.",
+      },
+    ],
+  },
+  {
+    title: "Security, Data & Access",
+    description:
+      "Important questions about managing operational information.",
+    questions: [
+      {
+        question: "How is access to Qrbuddy managed?",
+        answer:
+          "Access can be structured around organizational roles, responsibilities and operational requirements. The exact access model depends on the configuration and deployment requirements of each organization.",
+      },
+      {
+        question: "Can different teams have different access?",
+        answer:
+          "Yes. Operational platforms commonly require different levels of access for administrators, managers, supervisors and operational users. Qrbuddy can be structured around the access requirements defined during implementation.",
+      },
+      {
+        question: "Does Qrbuddy maintain operational records?",
+        answer:
+          "Qrbuddy is designed to create structured records of operational activities, including relevant requests, tasks, checks, evidence and workflow status, depending on the modules being used.",
       },
     ],
   },
 ];
 
-const allFaqs = faqGroups.flatMap((group) => group.questions);
+const quickAnswers = [
+  "Industry-agnostic platform",
+  "Modular operational capabilities",
+  "Workflow-driven execution",
+  "Ownership and SLA/TAT visibility",
+  "Evidence and auditability",
+  "Operational analytics",
+];
 
-export default function FAQPage() {
+function FAQItem({
+  question,
+  answer,
+}: {
+  question: string;
+  answer: string;
+}) {
   return (
-    <main className="bg-white">
+    <details className="group rounded-[18px] border border-[#dce6ee] bg-white transition duration-300 hover:border-[#c8d9e7] hover:shadow-[0_8px_28px_rgba(16,45,70,0.05)]">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-5 px-5 py-5 md:px-6">
+        <span className="text-[15px] font-bold leading-[1.5] text-[#0b1b2b] md:text-[16px]">
+          {question}
+        </span>
 
-      {/* Hero */}
-      <section className="relative overflow-hidden border-b border-slate-100 bg-[#f6f9fc]">
-        <div className="absolute -left-32 top-10 h-72 w-72 rounded-full bg-blue-100/50 blur-3xl" />
-        <div className="absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-cyan-100/40 blur-3xl" />
+        <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-[#f0f6fb] text-[#155eef] transition-transform duration-300 group-open:rotate-180">
+          <ChevronDown size={17} />
+        </span>
+      </summary>
 
-        <div className="relative mx-auto max-w-[1180px] px-5 pb-20 pt-20 sm:px-8 lg:px-0 lg:pb-24 lg:pt-28">
-
-          <div className="mx-auto max-w-3xl text-center">
-
-            <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white px-4 py-2 text-[11px] font-bold uppercase tracking-[0.14em] text-blue-600 shadow-sm">
-              <HelpCircle className="h-3.5 w-3.5" />
-              Qrbuddy FAQ
-            </div>
-
-            <h1 className="mt-7 text-4xl font-extrabold leading-[1.05] tracking-[-0.045em] text-[#0b1b2b] sm:text-5xl lg:text-6xl">
-              Questions about
-              <span className="block text-blue-600">
-                Qrbuddy?
-              </span>
-            </h1>
-
-            <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-[#5d6e7f] sm:text-lg">
-              Learn how Qrbuddy helps hospitals bring service requests,
-              workflows, SOPs, assets, audits, feedback and compliance into
-              a more accountable operating model.
-            </p>
-
-          </div>
-
-          {/* Trust points */}
-          <div className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-x-7 gap-y-3">
-
-            {[
-              "Hospital-focused workflows",
-              "Ownership & accountability",
-              "SLA / TAT visibility",
-              "Evidence & verification",
-            ].map((item) => (
-              <div
-                key={item}
-                className="flex items-center gap-2 text-xs font-semibold text-slate-600"
-              >
-                <CheckCircle2 className="h-4 w-4 text-blue-600" />
-                {item}
-              </div>
-            ))}
-
-          </div>
-
-        </div>
-      </section>
-
-      {/* FAQ Content */}
-      <section className="mx-auto max-w-[1180px] px-5 py-16 sm:px-8 lg:py-24">
-
-        <div className="space-y-14">
-
-          {faqGroups.map((group) => (
-            <section key={group.title}>
-
-              <div className="mb-6">
-                <h2 className="text-2xl font-extrabold tracking-[-0.025em] text-[#0b1b2b]">
-                  {group.title}
-                </h2>
-
-                <p className="mt-2 text-sm leading-6 text-slate-500">
-                  {group.description}
-                </p>
-              </div>
-
-              <FAQAccordion questions={group.questions} />
-
-            </section>
-          ))}
-
-        </div>
-
-      </section>
-
-      {/* CTA */}
-      <section className="border-t border-slate-100 bg-[#f6f9fc]">
-        <div className="mx-auto max-w-[1100px] px-5 py-16 sm:px-8 lg:py-20">
-
-          <div className="relative overflow-hidden rounded-[28px] bg-[#0b1b2b] px-7 py-12 text-center sm:px-12">
-
-            <div className="absolute -left-20 -top-20 h-56 w-56 rounded-full bg-blue-600/20 blur-3xl" />
-            <div className="absolute -bottom-24 -right-20 h-64 w-64 rounded-full bg-cyan-500/10 blur-3xl" />
-
-            <div className="relative">
-
-              <ShieldCheck className="mx-auto h-9 w-9 text-blue-400" />
-
-              <h2 className="mx-auto mt-5 max-w-2xl text-3xl font-extrabold tracking-[-0.035em] text-white sm:text-4xl">
-                Still have questions?
-              </h2>
-
-              <p className="mx-auto mt-4 max-w-xl text-sm leading-6 text-slate-400 sm:text-base">
-                See how Qrbuddy can fit into your hospital's operational
-                workflows. Request a walkthrough with the Intellisia
-                Technologies team.
-              </p>
-
-              <div className="mt-8 flex flex-wrap justify-center gap-3">
-
-                <Link
-                  href="/contact"
-                  className="group inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-500"
-                >
-                  Request a walkthrough
-                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-                </Link>
-
-                <Link
-                  href="/qrbuddy"
-                  className="inline-flex items-center rounded-xl border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-white/10"
-                >
-                  Explore Qrbuddy
-                </Link>
-
-              </div>
-
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-    </main>
+      <div className="border-t border-[#edf1f4] px-5 pb-5 pt-4 md:px-6 md:pb-6">
+        <p className="text-sm leading-[1.8] text-[#607083]">
+          {answer}
+        </p>
+      </div>
+    </details>
   );
 }
 
-/* -------------------------------------------------------------------------- */
-/* FAQ JSON-LD                                                                */
-/* -------------------------------------------------------------------------- */
-
-function FAQSchema() {
+export default function FAQPage() {
   return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{
-        __html: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: allFaqs.map((faq) => ({
-            "@type": "Question",
-            name: faq.question,
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: faq.answer,
-            },
-          })),
-        }),
-      }}
-    />
+    <main>
+      {/* HERO */}
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#f5faff] via-[#f8fbfd] to-white py-14 md:py-[88px]">
+        <div className="absolute left-1/2 top-[-160px] h-[430px] w-[760px] -translate-x-1/2 rounded-full bg-[#dcecff]/40 blur-3xl" />
+
+        <div className="relative mx-auto w-[calc(100%-28px)] max-w-[1000px] md:w-[calc(100%-40px)]">
+          <div className="mb-8 text-[13px] text-[#738495]">
+            <Link
+              href="/"
+              className="transition hover:text-[#155eef]"
+            >
+              Home
+            </Link>{" "}
+            / FAQ
+          </div>
+
+          <div className="text-center">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#cfe0ee] bg-white px-3.5 py-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#15519d] shadow-sm">
+              <HelpCircle size={14} />
+              Frequently Asked Questions
+            </span>
+
+            <h1 className="mx-auto mt-6 max-w-[850px] text-[clamp(42px,6vw,68px)] font-extrabold leading-[1.03] tracking-[-0.045em] text-[#0b1b2b]">
+              Everything you need to know about{" "}
+              <span className="text-[#155eef]">Qrbuddy.</span>
+            </h1>
+
+            <p className="mx-auto mt-6 max-w-[720px] text-[16px] leading-[1.8] text-[#607083] md:text-[18px]">
+              Learn how Qrbuddy helps organizations connect workflows,
+              accountability, evidence and operational performance through
+              one connected platform.
+            </p>
+          </div>
+
+          {/* Quick value strip */}
+          <div className="mt-10 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+            {quickAnswers.map((item) => (
+              <div
+                key={item}
+                className="flex items-center gap-2.5 rounded-xl border border-[#dce6ee] bg-white/90 px-4 py-3 text-left shadow-sm"
+              >
+                <CheckCircle2
+                  size={16}
+                  className="shrink-0 text-[#0c9766]"
+                />
+                <span className="text-xs font-semibold text-[#41566a]">
+                  {item}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ CONTENT */}
+      <section className="bg-white py-[68px] md:py-[100px]">
+        <div className="mx-auto w-[calc(100%-28px)] max-w-[1000px] md:w-[calc(100%-40px)]">
+          <div className="space-y-14">
+            {faqGroups.map((group, groupIndex) => (
+              <section key={group.title}>
+                <div className="mb-6">
+                  <div className="flex items-center gap-3">
+                    <span className="grid h-9 w-9 place-items-center rounded-xl bg-[#eaf3ff] text-[11px] font-extrabold text-[#155eef]">
+                      {String(groupIndex + 1).padStart(2, "0")}
+                    </span>
+
+                    <h2 className="text-[24px] font-extrabold tracking-[-0.025em] text-[#0b1b2b] md:text-[28px]">
+                      {group.title}
+                    </h2>
+                  </div>
+
+                  <p className="mt-2 ml-12 max-w-[680px] text-sm leading-[1.7] text-[#738495]">
+                    {group.description}
+                  </p>
+                </div>
+
+                <div className="space-y-3">
+                  {group.questions.map((faq) => (
+                    <FAQItem
+                      key={faq.question}
+                      question={faq.question}
+                      answer={faq.answer}
+                    />
+                  ))}
+                </div>
+              </section>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="bg-[#f6fafc] py-[72px] md:py-[100px]">
+        <div className="mx-auto w-[calc(100%-28px)] max-w-[900px] text-center md:w-[calc(100%-40px)]">
+          <div className="mx-auto grid h-12 w-12 place-items-center rounded-2xl bg-[#eaf3ff] text-[#155eef]">
+            <MessageCircle size={22} />
+          </div>
+
+          <h2 className="mt-5 text-[clamp(34px,5vw,54px)] font-extrabold leading-[1.06] tracking-[-0.04em] text-[#0b1b2b]">
+            Still have questions?
+          </h2>
+
+          <p className="mx-auto mt-4 max-w-[650px] text-[16px] leading-[1.8] text-[#607083]">
+            Tell us about your organization and operational requirements.
+            Our team can walk you through how Qrbuddy could fit into your
+            workflows.
+          </p>
+
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#155eef] px-5 py-3.5 text-sm font-bold text-white shadow-[0_10px_25px_rgba(21,94,239,0.2)] transition duration-300 hover:-translate-y-0.5 hover:bg-[#0f52d6]"
+            >
+              Talk to our team
+              <ArrowRight size={16} />
+            </Link>
+
+            <Link
+              href="/qrbuddy"
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#d4e0e8] bg-white px-5 py-3.5 text-sm font-bold text-[#0b1b2b] transition duration-300 hover:-translate-y-0.5"
+            >
+              Explore Qrbuddy
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* SEO-friendly bottom context */}
+      <section className="border-t border-[#e5edf2] bg-white py-10">
+        <div className="mx-auto w-[calc(100%-28px)] max-w-[900px] md:w-[calc(100%-40px)]">
+          <p className="text-center text-xs leading-[1.8] text-[#8a98a5]">
+            Qrbuddy by Intellisia Technologies is an operational management
+            platform for organizations looking to connect workflows,
+            requests, SOPs, assets, audits, compliance, feedback and
+            operational performance in one system.
+          </p>
+        </div>
+      </section>
+    </main>
   );
 }

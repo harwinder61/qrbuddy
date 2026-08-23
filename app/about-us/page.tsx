@@ -2,575 +2,509 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
+  BarChart3,
   CheckCircle2,
-  Eye,
+  ClipboardCheck,
   Layers3,
+  Settings2,
+  ShieldCheck,
   Target,
   Workflow,
-  BarChart3,
-  ShieldCheck,
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About Us | Intellisia Technologies",
+  title: "About Intellisia Technologies",
   description:
-    "Learn about Intellisia Technologies and our approach to improving hospital operational excellence through structured, measurable digital workflows with Qrbuddy.",
+    "Intellisia Technologies builds operational software that helps organizations connect workflows, people, processes, assets, compliance and performance through one connected operating platform.",
   keywords: [
     "Intellisia Technologies",
     "Qrbuddy",
-    "hospital technology company",
-    "hospital operations technology",
-    "hospital operational excellence",
-    "hospital workflow software",
-    "healthcare operations software",
+    "operational management software",
+    "operations management platform",
+    "workflow management software",
+    "business operations software",
+    "operational excellence software",
+    "enterprise workflow platform",
   ],
   alternates: {
-    canonical: "/about",
+    canonical: "/about-us",
   },
   openGraph: {
-    title: "About Intellisia Technologies | Qrbuddy",
+    title: "About Intellisia Technologies",
     description:
-      "Building digital operating workflows for better hospital operational excellence.",
+      "Building technology that helps organizations turn operational complexity into structured, measurable execution.",
     type: "website",
   },
 };
 
-const principles = [
+const industries = [
   {
-    icon: Workflow,
-    title: "Make work executable",
+    title: "Healthcare",
     description:
-      "Turn operational processes and SOPs into structured workflows that teams can actually execute.",
+      "Connect service operations, assets, compliance, feedback and administrative workflows.",
   },
   {
-    icon: Target,
-    title: "Create accountability",
+    title: "Hospitality",
     description:
-      "Give activities clear ownership, turnaround expectations and escalation paths.",
+      "Coordinate guest services, maintenance, requests, housekeeping and operational workflows.",
   },
   {
-    icon: Eye,
-    title: "Make operations visible",
+    title: "Manufacturing",
     description:
-      "Bring operational activity, exceptions, performance and evidence into management visibility.",
+      "Manage production support, maintenance, inspections, quality and compliance workflows.",
   },
   {
-    icon: BarChart3,
-    title: "Improve continuously",
+    title: "Education",
     description:
-      "Use operational data, audits and feedback to identify gaps and strengthen processes.",
+      "Streamline campus operations, facilities, assets, requests and administrative processes.",
+  },
+  {
+    title: "Retail & Services",
+    description:
+      "Connect customer requests, store operations, service workflows, assets and feedback.",
+  },
+  {
+    title: "Corporate & Enterprise",
+    description:
+      "Create a unified operational layer across departments, support functions and business processes.",
   },
 ];
 
-const operatingModel = [
+const principles = [
   {
-    number: "01",
-    title: "Standardize",
-    description: "Define SOPs, roles and service standards.",
+    icon: Workflow,
+    title: "Workflow-driven",
+    description:
+      "We believe operational work should move through clearly defined processes rather than fragmented follow-ups.",
   },
   {
-    number: "02",
-    title: "Digitize",
-    description: "Convert processes into workflows and checklists.",
+    icon: Target,
+    title: "Accountability-first",
+    description:
+      "Every important task should have a clear owner, expected timeline and visible status.",
   },
   {
-    number: "03",
-    title: "Execute",
-    description: "Assign work with ownership and TAT.",
+    icon: ShieldCheck,
+    title: "Evidence-led",
+    description:
+      "Execution becomes stronger when actions, checks and outcomes can be verified.",
   },
   {
-    number: "04",
-    title: "Monitor",
-    description: "Track SLA, compliance, assets and performance.",
-  },
-  {
-    number: "05",
-    title: "Audit",
-    description: "Identify deviations with evidence.",
-  },
-  {
-    number: "06",
-    title: "Improve",
-    description: "Drive corrective actions and strengthen the process.",
+    icon: BarChart3,
+    title: "Data-informed",
+    description:
+      "Operational data should help teams understand recurring problems and make better decisions.",
   },
 ];
 
 const capabilities = [
-  "Service management",
-  "SOP execution",
+  "Requests & service management",
+  "Workflow & SOP execution",
   "Asset management",
-  "Audits",
-  "Compliance",
-  "Service experience",
+  "Feedback management",
+  "Audit management",
+  "Compliance management",
+  "Order & task management",
+  "Gatepass & movement management",
+  "Legal & case management",
 ];
 
 export default function AboutPage() {
   return (
-    <main className="bg-white">
+    <>
+      {/* =========================================================
+          HERO
+      ========================================================= */}
+      <section className="relative overflow-hidden bg-gradient-to-b from-[#f5faff] via-[#f8fbfd] to-white py-14 md:py-[90px]">
+        <div className="absolute left-1/2 top-0 h-[420px] w-[760px] -translate-x-1/2 rounded-full bg-[#dcecff]/30 blur-3xl" />
 
-      {/* ================================================================ */}
-      {/* HERO */}
-      {/* ================================================================ */}
+        <div className="relative mx-auto w-[calc(100%-28px)] max-w-[1180px] md:w-[calc(100%-40px)]">
+          <div className="mb-8 text-[13px] text-[#738495]">
+            <Link
+              href="/"
+              className="transition hover:text-[#155eef]"
+            >
+              Home
+            </Link>{" "}
+            / About Us
+          </div>
 
-      <section className="relative overflow-hidden border-b border-slate-100 bg-[#f6f9fc]">
-
-        <div className="absolute -left-32 top-10 h-80 w-80 rounded-full bg-blue-100/50 blur-3xl" />
-
-        <div className="absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-cyan-100/40 blur-3xl" />
-
-        <div className="relative mx-auto max-w-[1200px] px-5 pb-20 pt-20 sm:px-8 lg:px-10 lg:pb-28 lg:pt-28">
-
-          <div className="mx-auto max-w-4xl text-center">
-
-            <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white px-4 py-2 text-[11px] font-bold uppercase tracking-[0.14em] text-blue-600 shadow-sm">
-              <span className="h-1.5 w-1.5 rounded-full bg-blue-600" />
+          <div className="mx-auto max-w-[900px] text-center">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#cfe0ee] bg-white px-3.5 py-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#15519d] shadow-sm">
+              <Layers3 size={14} />
               About Intellisia Technologies
-            </div>
+            </span>
 
-            <h1 className="mt-7 text-4xl font-extrabold leading-[1.04] tracking-[-0.045em] text-[#0b1b2b] sm:text-5xl lg:text-6xl">
-              Building better systems
-              <span className="block text-blue-600">
-                for hospital operations.
+            <h1 className="mt-6 text-[clamp(42px,6vw,70px)] font-extrabold leading-[1.02] tracking-[-0.045em] text-[#0b1b2b]">
+              Building technology for{" "}
+              <span className="text-[#155eef]">
+                better-run organizations.
               </span>
             </h1>
 
-            <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-[#5d6e7f] sm:text-lg">
-              Intellisia Technologies is focused on helping hospitals turn
-              complex operational processes into structured, accountable and
-              measurable digital workflows.
+            <p className="mx-auto mt-6 max-w-[760px] text-[16px] leading-[1.8] text-[#607083] md:text-[18px]">
+              Intellisia Technologies builds operational software that helps
+              organizations bring people, processes, workflows, assets and
+              performance together in one connected operating environment.
             </p>
 
-            <div className="mt-9 flex flex-wrap justify-center gap-3">
-
+            <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Link
                 href="/qrbuddy"
-                className="group inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 text-sm font-bold text-white shadow-[0_10px_30px_rgba(37,99,235,0.2)] transition hover:bg-blue-700"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#155eef] px-5 py-3.5 text-sm font-bold text-white shadow-[0_10px_25px_rgba(21,94,239,0.22)] transition duration-300 hover:-translate-y-0.5 hover:bg-[#0f52d6]"
               >
                 Explore Qrbuddy
-
-                <ArrowRight
-                  className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
-                />
+                <ArrowRight size={16} />
               </Link>
 
               <Link
                 href="/contact"
-                className="inline-flex items-center rounded-xl border border-slate-200 bg-white px-6 py-3.5 text-sm font-bold text-slate-700 transition hover:border-blue-200 hover:text-blue-600"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#d4e0e8] bg-white px-5 py-3.5 text-sm font-bold text-[#0b1b2b] transition duration-300 hover:-translate-y-0.5 hover:border-[#bcd0e0]"
               >
-                Request a walkthrough
+                Talk to our team
               </Link>
-
             </div>
-
           </div>
-
         </div>
       </section>
 
-
-      {/* ================================================================ */}
-      {/* THE PROBLEM WE FOCUS ON */}
-      {/* ================================================================ */}
-
-      <section className="mx-auto max-w-[1200px] px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
-
-        <div className="grid gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
-
+      {/* =========================================================
+          WHO WE ARE
+      ========================================================= */}
+      <section className="py-[72px] md:py-[100px]">
+        <div className="mx-auto grid w-[calc(100%-28px)] max-w-[1180px] items-center gap-12 md:w-[calc(100%-40px)] lg:grid-cols-2 lg:gap-[80px]">
           <div>
+            <span className="inline-flex items-center rounded-full border border-[#cfe0ee] bg-[#f5faff] px-3 py-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#15519d]">
+              Who we are
+            </span>
 
-            <div className="text-[11px] font-bold uppercase tracking-[0.16em] text-blue-600">
-              Why we exist
-            </div>
-
-            <h2 className="mt-4 text-3xl font-extrabold leading-[1.08] tracking-[-0.035em] text-[#0b1b2b] sm:text-4xl">
-              Clinical excellence depends on operational excellence around it.
+            <h2 className="mt-4 text-[clamp(34px,4vw,54px)] font-extrabold leading-[1.06] tracking-[-0.04em] text-[#0b1b2b]">
+              Technology built around how organizations actually work.
             </h2>
 
+            <p className="mt-5 text-[17px] leading-[1.8] text-[#607083]">
+              Organizations depend on hundreds of activities happening every
+              day — requests being raised, tasks being assigned, processes
+              being followed, assets being maintained, issues being resolved
+              and compliance requirements being completed.
+            </p>
+
+            <p className="mt-4 text-[17px] leading-[1.8] text-[#607083]">
+              Yet much of this operational work is still managed through
+              disconnected tools, spreadsheets, messages, calls and manual
+              follow-ups.
+            </p>
+
+            <p className="mt-4 text-[17px] leading-[1.8] text-[#607083]">
+              Intellisia exists to bring structure to that complexity.
+            </p>
           </div>
 
-          <div className="space-y-5">
-
-            <p className="text-base leading-7 text-slate-600">
-              Hospitals bring together multiple departments, vendors and
-              support teams that execute hundreds of activities every day.
-              When these activities are managed through disconnected tools
-              and manual follow-up, operational visibility becomes difficult.
-            </p>
-
-            <p className="text-base leading-7 text-slate-600">
-              The result can be unclear ownership, delayed service,
-              operational gaps, compliance exposure, asset downtime and
-              inconsistent service experiences.
-            </p>
-
-            <div className="rounded-2xl border border-blue-100 bg-blue-50/60 p-5">
-
-              <div className="flex gap-3">
-
-                <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-blue-600" />
+          <div className="rounded-[28px] border border-[#dce6ee] bg-[#f5f9fc] p-5 md:p-7">
+            <div className="rounded-[22px] border border-[#dce6ee] bg-white p-6 shadow-[0_12px_35px_rgba(16,45,70,0.05)]">
+              <div className="flex items-center gap-3 border-b border-[#e8eef3] pb-5">
+                <div className="grid h-11 w-11 place-items-center rounded-xl bg-[#eaf3ff] text-[#155eef]">
+                  <Settings2 size={21} />
+                </div>
 
                 <div>
-                  <p className="text-sm font-bold text-[#0b1b2b]">
-                    The operational challenge
+                  <p className="text-[11px] font-bold uppercase tracking-[0.1em] text-[#738495]">
+                    Our focus
                   </p>
 
-                  <p className="mt-1 text-sm leading-6 text-slate-600">
-                    Hospitals may already have SOPs. The challenge is making
-                    those SOPs executable, accountable and measurable in
-                    everyday operations.
-                  </p>
+                  <h3 className="mt-1 text-[18px] font-extrabold text-[#0b1b2b]">
+                    Operational clarity
+                  </h3>
                 </div>
-
               </div>
 
-            </div>
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-      {/* ================================================================ */}
-      {/* OUR APPROACH */}
-      {/* ================================================================ */}
-
-      <section className="border-y border-slate-100 bg-[#f6f9fc]">
-
-        <div className="mx-auto max-w-[1200px] px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
-
-          <div className="mx-auto max-w-3xl text-center">
-
-            <div className="text-[11px] font-bold uppercase tracking-[0.16em] text-blue-600">
-              Our approach
-            </div>
-
-            <h2 className="mt-4 text-3xl font-extrabold tracking-[-0.035em] text-[#0b1b2b] sm:text-4xl">
-              From processes to operational excellence.
-            </h2>
-
-            <p className="mt-5 text-base leading-7 text-slate-600">
-              We believe hospital operations become stronger when processes
-              are standardized, digitized, executed, monitored and improved
-              as one connected operating model.
-            </p>
-
-          </div>
-
-
-          {/* Operating Model */}
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-
-            {operatingModel.map((item) => (
-              <div
-                key={item.number}
-                className="rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_8px_30px_rgba(15,23,42,0.04)]"
-              >
-
-                <div className="flex items-center justify-between">
-
-                  <span className="text-sm font-extrabold text-blue-600">
-                    {item.number}
-                  </span>
-
-                  <span className="h-2 w-2 rounded-full bg-blue-500" />
-
-                </div>
-
-                <h3 className="mt-6 text-lg font-bold text-[#0b1b2b]">
-                  {item.title}
-                </h3>
-
-                <p className="mt-2 text-sm leading-6 text-slate-500">
-                  {item.description}
-                </p>
-
-              </div>
-            ))}
-
-          </div>
-
-        </div>
-
-      </section>
-
-
-      {/* ================================================================ */}
-      {/* QRBUDDY */}
-      {/* ================================================================ */}
-
-      <section className="mx-auto max-w-[1200px] px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
-
-        <div className="grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
-
-          <div>
-
-            <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-blue-600">
-              Our platform
-            </div>
-
-            <h2 className="mt-5 text-3xl font-extrabold leading-[1.08] tracking-[-0.035em] text-[#0b1b2b] sm:text-4xl">
-              Qrbuddy is the operational layer built for hospitals.
-            </h2>
-
-            <p className="mt-5 text-base leading-7 text-slate-600">
-              Qrbuddy connects hospital support operations through one
-              operating model. It brings together service management, SOP
-              execution, assets, audits, compliance and service experience
-              instead of treating each activity as a disconnected process.
-            </p>
-
-            <p className="mt-4 text-base leading-7 text-slate-600">
-              The platform is designed around the level where work actually
-              happens: ownership, workflow, SLA/TAT, evidence, escalation
-              and analytics.
-            </p>
-
-            <Link
-              href="/qrbuddy"
-              className="group mt-7 inline-flex items-center gap-2 text-sm font-bold text-blue-600"
-            >
-              Explore the Qrbuddy platform
-
-              <ArrowRight
-                className="h-4 w-4 transition-transform group-hover:translate-x-1"
-              />
-            </Link>
-
-          </div>
-
-
-          {/* Platform card */}
-          <div className="rounded-[28px] border border-slate-200 bg-[#f8fafc] p-5 sm:p-7">
-
-            <div className="rounded-2xl bg-[#0b1b2b] p-6 text-white sm:p-8">
-
-              <div className="flex items-center justify-between">
-
-                <div>
-                  <div className="text-[10px] font-bold uppercase tracking-[0.15em] text-blue-400">
-                    Qrbuddy
-                  </div>
-
-                  <div className="mt-1 text-lg font-bold">
-                    Hospital Operations
-                  </div>
-                </div>
-
-                <Layers3 className="h-6 w-6 text-blue-400" />
-
-              </div>
-
-              <div className="mt-8 space-y-3">
-
-                {capabilities.map((item) => (
+              <div className="mt-5 space-y-4">
+                {[
+                  "Make work visible",
+                  "Make ownership clear",
+                  "Make execution measurable",
+                  "Make improvement continuous",
+                ].map((item) => (
                   <div
                     key={item}
-                    className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3"
+                    className="flex items-center gap-3"
                   >
-                    <CheckCircle2 className="h-4 w-4 shrink-0 text-blue-400" />
+                    <span className="grid h-7 w-7 place-items-center rounded-full bg-[#e1f8ee] text-[#0c9766]">
+                      <CheckCircle2 size={15} />
+                    </span>
 
-                    <span className="text-sm font-medium text-slate-300">
+                    <span className="text-sm font-semibold text-[#33485c]">
                       {item}
                     </span>
                   </div>
                 ))}
-
               </div>
-
-              <div className="mt-6 border-t border-white/10 pt-5">
-
-                <div className="grid grid-cols-3 gap-3 text-center">
-
-                  <div>
-                    <div className="text-lg font-bold text-white">
-                      SLA
-                    </div>
-                    <div className="mt-1 text-[9px] uppercase tracking-wider text-slate-500">
-                      Visibility
-                    </div>
-                  </div>
-
-                  <div>
-                    <div className="text-lg font-bold text-white">
-                      TAT
-                    </div>
-                    <div className="mt-1 text-[9px] uppercase tracking-wider text-slate-500">
-                      Tracking
-                    </div>
-                  </div>
-
-                  <div>
-                    <div className="text-lg font-bold text-white">
-                      Data
-                    </div>
-                    <div className="mt-1 text-[9px] uppercase tracking-wider text-slate-500">
-                      Insights
-                    </div>
-                  </div>
-
-                </div>
-
-              </div>
-
             </div>
-
           </div>
-
         </div>
-
       </section>
 
+      {/* =========================================================
+          OUR PURPOSE
+      ========================================================= */}
+      <section className="bg-[#071525] py-[72px] text-white md:py-[100px]">
+        <div className="mx-auto w-[calc(100%-28px)] max-w-[900px] text-center md:w-[calc(100%-40px)]">
+          <span className="inline-flex items-center rounded-full border border-white/10 bg-white/[0.05] px-3 py-2 text-[11px] font-bold uppercase tracking-[0.1em] text-blue-300">
+            Our purpose
+          </span>
 
-      {/* ================================================================ */}
-      {/* PRINCIPLES */}
-      {/* ================================================================ */}
+          <h2 className="mt-5 text-[clamp(34px,5vw,58px)] font-extrabold leading-[1.06] tracking-[-0.04em]">
+            Turn operational complexity into{" "}
+            <span className="text-blue-400">
+              structured execution.
+            </span>
+          </h2>
 
-      <section className="border-y border-slate-100 bg-white">
+          <p className="mx-auto mt-6 max-w-[720px] text-[16px] leading-[1.8] text-slate-400 md:text-[18px]">
+            Our goal is simple: give organizations the technology they need
+            to coordinate work more effectively, create accountability,
+            capture evidence and continuously improve how they operate.
+          </p>
+        </div>
+      </section>
 
-        <div className="mx-auto max-w-[1200px] px-5 py-20 sm:px-8 lg:px-10 lg:py-28">
+      {/* =========================================================
+          WHAT WE BUILD
+      ========================================================= */}
+      <section className="py-[72px] md:py-[100px]">
+        <div className="mx-auto w-[calc(100%-28px)] max-w-[1180px] md:w-[calc(100%-40px)]">
+          <div className="mx-auto mb-12 max-w-[780px] text-center">
+            <span className="inline-flex items-center rounded-full border border-[#cfe0ee] bg-[#f5faff] px-3 py-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#15519d]">
+              What we build
+            </span>
 
-          <div className="max-w-2xl">
-
-            <div className="text-[11px] font-bold uppercase tracking-[0.16em] text-blue-600">
-              What guides us
-            </div>
-
-            <h2 className="mt-4 text-3xl font-extrabold tracking-[-0.035em] text-[#0b1b2b] sm:text-4xl">
-              Four principles behind the platform.
+            <h2 className="mt-4 text-[clamp(34px,4vw,54px)] font-extrabold leading-[1.06] tracking-[-0.04em] text-[#0b1b2b]">
+              One platform for the work behind the work.
             </h2>
 
+            <p className="mx-auto mt-4 max-w-[700px] text-[16px] leading-[1.75] text-[#607083]">
+              Our flagship platform, Qrbuddy, connects operational
+              capabilities that are often managed separately.
+            </p>
           </div>
 
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {capabilities.map((capability, index) => (
+              <div
+                key={capability}
+                className="flex items-center gap-3 rounded-[16px] border border-[#dce6ee] bg-white p-4 shadow-[0_6px_25px_rgba(16,45,70,0.035)]"
+              >
+                <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-[#eaf3ff] text-[10px] font-extrabold text-[#155eef]">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
 
-          <div className="mt-12 grid gap-5 md:grid-cols-2">
+                <span className="text-sm font-bold text-[#263c50]">
+                  {capability}
+                </span>
+              </div>
+            ))}
+          </div>
 
-            {principles.map((item) => {
-              const Icon = item.icon;
+          <div className="mt-9 text-center">
+            <Link
+              href="/qrbuddy"
+              className="inline-flex items-center gap-2 text-sm font-bold text-[#155eef]"
+            >
+              Explore the Qrbuddy platform
+              <ArrowRight size={16} />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================
+          PRINCIPLES
+      ========================================================= */}
+      <section className="bg-[#f6fafc] py-[72px] md:py-[100px]">
+        <div className="mx-auto w-[calc(100%-28px)] max-w-[1180px] md:w-[calc(100%-40px)]">
+          <div className="mb-12 max-w-[780px]">
+            <span className="inline-flex items-center rounded-full border border-[#cfe0ee] bg-white px-3 py-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#15519d]">
+              How we think
+            </span>
+
+            <h2 className="mt-4 text-[clamp(34px,4vw,54px)] font-extrabold leading-[1.06] tracking-[-0.04em] text-[#0b1b2b]">
+              Our approach to operational technology.
+            </h2>
+
+            <p className="mt-4 max-w-[700px] text-[16px] leading-[1.75] text-[#607083]">
+              We design around the realities of operational teams — where
+              execution, accountability and consistency matter every day.
+            </p>
+          </div>
+
+          <div className="grid gap-4 md:grid-cols-2">
+            {principles.map((principle) => {
+              const Icon = principle.icon;
 
               return (
                 <div
-                  key={item.title}
-                  className="group rounded-2xl border border-slate-200 p-6 transition duration-300 hover:-translate-y-1 hover:border-blue-200 hover:shadow-[0_18px_50px_rgba(15,23,42,0.07)] sm:p-7"
+                  key={principle.title}
+                  className="rounded-[22px] border border-[#dce6ee] bg-white p-6 shadow-[0_8px_30px_rgba(16,45,70,0.04)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_14px_35px_rgba(16,45,70,0.07)]"
                 >
-
-                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-blue-600 transition group-hover:bg-blue-600 group-hover:text-white">
-                    <Icon className="h-5 w-5" />
+                  <div className="grid h-11 w-11 place-items-center rounded-xl bg-[#eaf3ff] text-[#155eef]">
+                    <Icon size={20} />
                   </div>
 
-                  <h3 className="mt-6 text-lg font-bold text-[#0b1b2b]">
-                    {item.title}
+                  <h3 className="mt-5 text-[20px] font-extrabold tracking-[-0.02em] text-[#0b1b2b]">
+                    {principle.title}
                   </h3>
 
-                  <p className="mt-2 max-w-lg text-sm leading-6 text-slate-500">
-                    {item.description}
+                  <p className="mt-2 text-sm leading-[1.7] text-[#607083]">
+                    {principle.description}
                   </p>
-
                 </div>
               );
             })}
-
           </div>
-
         </div>
-
       </section>
 
+      {/* =========================================================
+          INDUSTRIES
+      ========================================================= */}
+      <section className="py-[72px] md:py-[100px]">
+        <div className="mx-auto w-[calc(100%-28px)] max-w-[1180px] md:w-[calc(100%-40px)]">
+          <div className="mx-auto mb-12 max-w-[800px] text-center">
+            <span className="inline-flex items-center rounded-full border border-[#cfe0ee] bg-[#f5faff] px-3 py-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#15519d]">
+              Built for different operating environments
+            </span>
 
-      {/* ================================================================ */}
-      {/* PROMISE */}
-      {/* ================================================================ */}
+            <h2 className="mt-4 text-[clamp(34px,4vw,54px)] font-extrabold leading-[1.06] tracking-[-0.04em] text-[#0b1b2b]">
+              One platform.
+              <br />
+              <span className="text-[#155eef]">
+                Many industries.
+              </span>
+            </h2>
 
-      <section className="bg-[#071525]">
-
-        <div className="mx-auto max-w-[1000px] px-5 py-20 text-center sm:px-8 lg:py-24">
-
-          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-600/10 text-blue-400">
-            <Target className="h-6 w-6" />
+            <p className="mx-auto mt-4 max-w-[720px] text-[16px] leading-[1.75] text-[#607083]">
+              Qrbuddy is designed around common operational challenges while
+              remaining flexible enough to adapt to different industries,
+              teams and workflows.
+            </p>
           </div>
 
-          <div className="mt-6 text-[11px] font-bold uppercase tracking-[0.18em] text-blue-400">
-            Our promise
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {industries.map((industry) => (
+              <Link
+                key={industry.title}
+                href={`/industries/${industry.title
+                  .toLowerCase()
+                  .replace(/ & /g, "-")
+                  .replace(/\s+/g, "-")}`}
+                className="group rounded-[20px] border border-[#dce6ee] bg-white p-6 shadow-[0_8px_30px_rgba(16,45,70,0.04)] transition duration-300 hover:-translate-y-1 hover:border-[#c5d8e8] hover:shadow-[0_14px_35px_rgba(16,45,70,0.08)]"
+              >
+                <div className="flex items-center justify-between gap-4">
+                  <h3 className="text-[19px] font-extrabold tracking-[-0.02em] text-[#0b1b2b]">
+                    {industry.title}
+                  </h3>
+
+                  <ArrowRight
+                    size={17}
+                    className="shrink-0 text-[#155eef] transition-transform duration-300 group-hover:translate-x-1"
+                  />
+                </div>
+
+                <p className="mt-3 text-sm leading-[1.7] text-[#607083]">
+                  {industry.description}
+                </p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================
+          OPERATING MODEL
+      ========================================================= */}
+      <section className="bg-[#f6fafc] py-[72px] md:py-[100px]">
+        <div className="mx-auto w-[calc(100%-28px)] max-w-[1180px] md:w-[calc(100%-40px)]">
+          <div className="mx-auto max-w-[800px] text-center">
+            <span className="inline-flex items-center rounded-full border border-[#cfe0ee] bg-white px-3 py-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#15519d]">
+              The Intellisia way
+            </span>
+
+            <h2 className="mt-4 text-[clamp(34px,4vw,54px)] font-extrabold leading-[1.06] tracking-[-0.04em] text-[#0b1b2b]">
+              Capture. Assign. Execute. Verify. Improve.
+            </h2>
+
+            <p className="mx-auto mt-4 max-w-[700px] text-[16px] leading-[1.75] text-[#607083]">
+              We believe operational excellence is not one large initiative.
+              It is the result of consistently executing thousands of smaller
+              workflows well.
+            </p>
           </div>
 
-          <h2 className="mx-auto mt-4 max-w-3xl text-3xl font-extrabold leading-tight tracking-[-0.035em] text-white sm:text-4xl lg:text-5xl">
-            Simplify operations.
-            <br />
-            Strengthen SOPs.
-            <br />
-            Build accountability.
+          <div className="mt-12 grid gap-3 md:grid-cols-5">
+            {[
+              ["01", "Capture", "Make work visible."],
+              ["02", "Assign", "Make ownership clear."],
+              ["03", "Execute", "Make processes repeatable."],
+              ["04", "Verify", "Make execution accountable."],
+              ["05", "Improve", "Make performance better."],
+            ].map(([number, title, description]) => (
+              <div
+                key={number}
+                className="rounded-[20px] border border-[#dce6ee] bg-white p-5 text-center"
+              >
+                <span className="text-[11px] font-extrabold tracking-[0.08em] text-[#155eef]">
+                  {number}
+                </span>
+
+                <h3 className="mt-3 text-[18px] font-extrabold text-[#0b1b2b]">
+                  {title}
+                </h3>
+
+                <p className="mt-1.5 text-[12px] leading-[1.6] text-[#738495]">
+                  {description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================
+          CTA
+      ========================================================= */}
+      <section className="bg-white py-[72px] md:py-[100px]">
+        <div className="mx-auto w-[calc(100%-28px)] max-w-[900px] text-center md:w-[calc(100%-40px)]">
+          <span className="inline-flex items-center rounded-full border border-[#cfe0ee] bg-[#f5faff] px-3 py-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#15519d]">
+            Let's build better operations
+          </span>
+
+          <h2 className="mt-5 text-[clamp(34px,5vw,58px)] font-extrabold leading-[1.06] tracking-[-0.04em] text-[#0b1b2b]">
+            Ready to make your operations more connected?
           </h2>
 
-          <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-slate-400 sm:text-base">
-            The goal is simple: help hospitals build greater control,
-            consistency, accountability and visibility across their
-            operational environment.
+          <p className="mx-auto mt-5 max-w-[680px] text-[16px] leading-[1.8] text-[#607083]">
+            Discover how Intellisia and Qrbuddy can help your organization
+            create more structured, accountable and measurable workflows.
           </p>
 
-          <div className="mt-9 flex flex-wrap justify-center gap-3">
-
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link
               href="/contact"
-              className="group inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-blue-500"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#155eef] px-5 py-3.5 text-sm font-bold text-white shadow-[0_10px_25px_rgba(21,94,239,0.2)] transition hover:-translate-y-0.5"
             >
-              Request a walkthrough
-
-              <ArrowRight
-                className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
-              />
+              Talk to our team
+              <ArrowRight size={16} />
             </Link>
 
             <Link
-              href="/modules"
-              className="inline-flex items-center rounded-xl border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-bold text-white transition hover:bg-white/10"
+              href="/qrbuddy"
+              className="inline-flex items-center gap-2 rounded-xl border border-[#d4e0e8] bg-white px-5 py-3.5 text-sm font-bold text-[#0b1b2b] transition hover:-translate-y-0.5"
             >
-              Explore modules
+              Explore Qrbuddy
             </Link>
-
           </div>
-
         </div>
-
       </section>
-
-
-      {/* ================================================================ */}
-      {/* FAQ / NEXT STEP */}
-      {/* ================================================================ */}
-
-      <section className="bg-[#f6f9fc]">
-
-        <div className="mx-auto max-w-[900px] px-5 py-16 text-center sm:px-8 lg:py-20">
-
-          <p className="text-sm font-semibold text-slate-500">
-            Want to understand how the platform fits your hospital?
-          </p>
-
-          <div className="mt-4 flex flex-wrap justify-center gap-5">
-
-            <Link
-              href="/faq"
-              className="text-sm font-bold text-blue-600 hover:text-blue-700"
-            >
-              Visit the FAQ
-            </Link>
-
-            <span className="text-slate-300">•</span>
-
-            <Link
-              href="/contact"
-              className="text-sm font-bold text-blue-600 hover:text-blue-700"
-            >
-              Talk to Intellisia
-            </Link>
-
-          </div>
-
-        </div>
-
-      </section>
-
-    </main>
+    </>
   );
 }

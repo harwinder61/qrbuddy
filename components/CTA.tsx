@@ -14,7 +14,7 @@ export function CTA({
 
             <div className="max-w-2xl">
               <div className="mb-3 text-[11px] font-bold uppercase tracking-[0.16em] text-blue-400">
-                Ready to improve hospital operations?
+                Ready to bring operational clarity to your organization?
               </div>
 
               <h2 className="text-2xl font-bold tracking-[-0.03em] text-white sm:text-3xl">
@@ -22,8 +22,7 @@ export function CTA({
               </h2>
 
               <p className="mt-3 max-w-xl text-sm leading-6 text-slate-200">
-                See how Qrbuddy can connect requests, workflows, SOPs,
-                assets, audits, feedback and compliance across your hospital.
+                See how Qrbuddy can connect requests, workflows, SOPs, assets, audits, feedback and compliance into one operating model.
               </p>
             </div>
 
