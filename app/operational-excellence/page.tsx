@@ -11,6 +11,7 @@ import {
   Zap,
 } from "lucide-react";
 import { CTA } from "@/components/CTA";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Operational Excellence Software | Qrbuddy",
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
     title: "Operational Excellence Software | Qrbuddy",
     description:
       "Turn operational complexity into structured, accountable and measurable execution with Qrbuddy.",
-    url: "https://www.intellisiatechnologies.com/operational-excellence",
+    url: `${SITE_URL}/operational-excellence`,
     type: "website",
   },
 };

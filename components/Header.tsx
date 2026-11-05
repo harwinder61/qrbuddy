@@ -19,6 +19,7 @@ import {
   Wrench,
 } from "lucide-react";
 import Image from "next/image";
+import { PORTAL_LOGIN_URL } from "@/lib/site";
 
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -398,22 +399,6 @@ export function Header() {
 
             <div className="invisible absolute right-0 top-full mt-2 w-[250px] translate-y-2 rounded-2xl border border-slate-200 bg-white p-2 opacity-0 shadow-[0_20px_50px_rgba(15,23,42,0.12)] transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
 
-              <Link
-                href="/blog"
-                className="flex gap-3 rounded-xl p-3 transition hover:bg-slate-50"
-              >
-                <BookOpen className="mt-0.5 h-5 w-5 shrink-0 text-blue-600" />
-
-                <div>
-                  <div className="text-[13px] font-bold text-slate-800">
-                    Blog
-                  </div>
-
-                  <div className="mt-1 text-[11px] leading-5 text-slate-500">
-                    Insights on operations, workflows and execution.
-                  </div>
-                </div>
-              </Link>
 
               <Link
                 href="/faq"
@@ -477,7 +462,7 @@ export function Header() {
         ========================================================= */}
         <div className="ml-3 hidden items-center border-l border-slate-200 pl-3 xl:flex">
           <Link
-            href="https://www.qrbuddy.in/login?redirect=/admin/e-ticket/"
+            href={PORTAL_LOGIN_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-lg px-3 py-2.5 text-[13px] font-semibold text-blue-600 transition hover:bg-slate-50"
@@ -505,7 +490,7 @@ export function Header() {
         <div className="ml-auto flex items-center gap-2 lg:hidden">
 
           <Link
-            href="https://www.qrbuddy.in/login?redirect=/admin/e-ticket/"
+            href={PORTAL_LOGIN_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-lg px-3 py-2 text-sm font-semibold text-blue-600 transition hover:bg-slate-50"
@@ -709,22 +694,6 @@ export function Header() {
 
               <div className="pb-3 pl-2">
 
-                <Link
-                  href="/blog"
-                  onClick={closeMobile}
-                  className="flex gap-3 rounded-xl px-3 py-3"
-                >
-                  <BookOpen className="h-5 w-5 shrink-0 text-blue-600" />
-
-                  <div>
-                    <div className="text-sm font-bold text-slate-800">
-                      Blog
-                    </div>
-                    <div className="mt-1 text-xs text-slate-500">
-                      Insights on operations and execution.
-                    </div>
-                  </div>
-                </Link>
 
                 <Link
                   href="/faq"

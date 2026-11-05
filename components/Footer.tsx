@@ -166,9 +166,6 @@ export function Footer() {
           {/* Resources */}
           <FooterColumn title="Resources">
 
-            <FooterLink href="/blog">
-              Blog
-            </FooterLink>
 
             <FooterLink href="/faq">
               FAQ

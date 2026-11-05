@@ -783,12 +783,6 @@ export default function HospitalOperationsPage() {
               Hospital Use Cases
             </Link>
 
-            <Link
-              href="/blog"
-              className="text-blue-600 transition hover:text-blue-700"
-            >
-              Hospital Operations Blog
-            </Link>
 
           </div>
 

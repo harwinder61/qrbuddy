@@ -18,6 +18,7 @@ import { modules, useCases } from "@/lib/data";
 import { ModuleCard } from "@/components/ModuleCard";
 import { CTA } from "@/components/CTA";
 import { JsonLd } from "@/components/JsonLd";
+import { SITE_URL } from "@/lib/site";
 
 const problemCards = [
   {
@@ -50,11 +51,11 @@ export default function Home() {
           "@context": "https://schema.org",
           "@type": "Organization",
           name: "Intellisia Technologies",
-          url: "https://www.intellisiatechnologies.com",
-          logo: "https://www.intellisiatechnologies.com/logo.png",
+          url: `${SITE_URL}`,
+          logo: `${SITE_URL}/logo.png`,
           description:
             "Intellisia Technologies develops operational software that helps organizations connect workflows, accountability, evidence and continuous improvement.",
-          sameAs: ["https://www.intellisiatechnologies.com"],
+          sameAs: [`${SITE_URL}`],
         }}
       />
 
@@ -66,13 +67,13 @@ export default function Home() {
           applicationCategory: "BusinessApplication",
           applicationSubCategory: "Operations Management Software",
           operatingSystem: "Web",
-          url: "https://www.intellisiatechnologies.com/qrbuddy",
+          url: `${SITE_URL}/qrbuddy`,
           description:
             "Qrbuddy is an operational management platform that connects requests, workflows, SOPs, assets, audits, compliance, feedback and operational performance into one connected system.",
           provider: {
             "@type": "Organization",
             name: "Intellisia Technologies",
-            url: "https://www.intellisiatechnologies.com",
+            url: `${SITE_URL}`,
           },
           featureList: [
             "Helpdesk Management",
