@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { APP_URL } from "@/lib/site";
 import { useState } from "react";
 import {
   ChevronDown,
@@ -477,7 +478,7 @@ export function Header() {
         ========================================================= */}
         <div className="ml-3 hidden items-center border-l border-slate-200 pl-3 xl:flex">
           <Link
-            href="https://www.qrbuddy.in/login?redirect=/admin/e-ticket/"
+            href={`${APP_URL}/login?redirect=/admin/e-ticket/`}
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-lg px-3 py-2.5 text-[13px] font-semibold text-blue-600 transition hover:bg-slate-50"
@@ -505,7 +506,7 @@ export function Header() {
         <div className="ml-auto flex items-center gap-2 lg:hidden">
 
           <Link
-            href="https://www.qrbuddy.in/login?redirect=/admin/e-ticket/"
+            href={`${APP_URL}/login?redirect=/admin/e-ticket/`}
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-lg px-3 py-2 text-sm font-semibold text-blue-600 transition hover:bg-slate-50"

@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -51,12 +52,12 @@ export async function generateMetadata({
       "business operations software",
     ],
     alternates: {
-      canonical: `https://www.intellisiatechnologies.com/modules/${m.slug}`,
+      canonical: `${SITE_URL}/modules/${m.slug}`,
     },
     openGraph: {
       title,
       description,
-      url: `https://www.intellisiatechnologies.com/modules/${m.slug}`,
+      url: `${SITE_URL}/modules/${m.slug}`,
       type: "website",
       siteName: "Intellisia Technologies",
     },
@@ -143,13 +144,13 @@ export default async function ModulePage({
           applicationCategory: "BusinessApplication",
           applicationSubCategory: "Operations Management Software",
           operatingSystem: "Web",
-          url: "https://www.intellisiatechnologies.com/qrbuddy",
+          url: `${SITE_URL}/qrbuddy`,
           description:
             "Qrbuddy is an operational management platform that connects requests, workflows, SOPs, assets, audits, compliance, feedback and operational performance into one connected system.",
           provider: {
             "@type": "Organization",
             name: "Intellisia Technologies",
-            url: "https://www.intellisiatechnologies.com",
+            url: `${SITE_URL}`,
           },
           featureList: modules.map((module) => module.name),
         }}
@@ -160,12 +161,12 @@ export default async function ModulePage({
           "@context": "https://schema.org",
           "@type": "WebPage",
           name: `${m.name} Software | Qrbuddy`,
-          url: `https://www.intellisiatechnologies.com/modules/${m.slug}`,
+          url: `${SITE_URL}/modules/${m.slug}`,
           description: m.description,
           isPartOf: {
             "@type": "WebSite",
             name: "Intellisia Technologies",
-            url: "https://www.intellisiatechnologies.com",
+            url: `${SITE_URL}`,
           },
           about: {
             "@type": "SoftwareApplication",

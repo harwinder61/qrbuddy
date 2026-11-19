@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
     title: "Operational Excellence Software | Qrbuddy",
     description:
       "Turn operational complexity into structured, accountable and measurable execution with Qrbuddy.",
-    url: "https://www.intellisiatechnologies.com/operational-excellence",
+    url: `${SITE_URL}/operational-excellence`,
     type: "website",
   },
 };

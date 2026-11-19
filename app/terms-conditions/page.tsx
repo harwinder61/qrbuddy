@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "hospital operations software",
   ],
   alternates: {
-    canonical: "/terms-and-conditions",
+    canonical: "/terms-conditions",
   },
   openGraph: {
     title: "Terms & Conditions | Intellisia Technologies",

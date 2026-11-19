@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
 import "./globals.css";
 import { DM_Sans } from "next/font/google";
@@ -12,7 +13,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.intellisiatechnologies.com"),
+  metadataBase: new URL(SITE_URL),
 
   title: {
     default:
