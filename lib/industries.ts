@@ -1,4 +1,5 @@
 
+
 export type Industry = {
   slug: string;
   number: string;
@@ -12,12 +13,30 @@ export type Industry = {
   metaDescription: string;
   keywords: string[];
   introduction: string;
-  challenges: { title: string; description: string }[];
-  solutions: { title: string; description: string }[];
-  workflow: { title: string; description: string }[];
+
+  challenges: {
+    title: string;
+    description: string;
+  }[];
+
+  solutions: {
+    title: string;
+    description: string;
+  }[];
+
+  workflow: {
+    title: string;
+    description: string;
+  }[];
+
   benefits: string[];
-  faqs: { question: string; answer: string }[];
+
+  faqs: {
+    question: string;
+    answer: string;
+  }[];
 };
+
 
 export const industries: Industry[] = [
   {
@@ -949,6 +968,6 @@ export const industries: Industry[] = [
   },
 ];
 
-export function getIndustry(slug: string) {
+export function getIndustry(slug: string): Industry | undefined {
   return industries.find((industry) => industry.slug === slug);
 }
