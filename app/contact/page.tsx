@@ -102,7 +102,7 @@ export default function ContactPage() {
             {/* Contact cards */}
             <div className="mt-8 space-y-3">
               <a
-                href="mailto:info@intellisiatechnologies.com"
+                href="mailto:info@https://resources.qrbuddy.in"
                 className="group flex items-center gap-4 rounded-2xl border border-[#dce6ee] bg-[#f8fbfd] p-4 transition duration-300 hover:-translate-y-0.5 hover:border-[#c5d8e8] hover:bg-white hover:shadow-[0_10px_30px_rgba(16,45,70,0.06)]"
               >
                 <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#eaf3ff] text-[#155eef]">
@@ -114,7 +114,7 @@ export default function ContactPage() {
                     Email
                   </p>
                   <p className="mt-1 text-sm font-bold text-[#0b1b2b]">
-                    info@intellisiatechnologies.com
+                    info@https://resources.qrbuddy.in
                   </p>
                 </div>
 

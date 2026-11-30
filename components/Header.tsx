@@ -37,24 +37,20 @@ export function Header() {
           className="flex shrink-0 items-center gap-3"
           aria-label="Qrbuddy home"
         >
-          <div className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-xl bg-slate-50">
+      
             <Image
               src="/logo.png"
               alt="Qrbuddy Logo"
-              width={32}
+              width={142}
               height={32}
               priority
             />
-          </div>
+         
 
           <div>
-            <div className="text-[17px] font-extrabold tracking-[-0.02em] text-slate-900">
-              Qrbuddy
-            </div>
+            
 
-            <div className="text-[9px] font-medium uppercase tracking-[0.12em] text-slate-400">
-              By Intellisia
-            </div>
+            
           </div>
         </Link>
 
@@ -95,7 +91,7 @@ export function Header() {
               </Link>
 
               <Link
-                href="/solutions/service-operations"
+                href="/service-operations"
                 className="flex gap-3 rounded-xl p-3 transition hover:bg-slate-50"
               >
                 <ClipboardCheck className="mt-0.5 h-5 w-5 shrink-0 text-blue-600" />
@@ -112,7 +108,7 @@ export function Header() {
               </Link>
 
               <Link
-                href="/solutions/facility-management"
+                href="/facility-management"
                 className="flex gap-3 rounded-xl p-3 transition hover:bg-slate-50"
               >
                 <Wrench className="mt-0.5 h-5 w-5 shrink-0 text-blue-600" />
@@ -129,7 +125,7 @@ export function Header() {
               </Link>
 
               <Link
-                href="/solutions/compliance"
+                href="/compliance-audit"
                 className="flex gap-3 rounded-xl p-3 transition hover:bg-slate-50"
               >
                 <ClipboardCheck className="mt-0.5 h-5 w-5 shrink-0 text-blue-600" />
@@ -162,7 +158,7 @@ export function Header() {
             <div className="invisible absolute left-1/2 top-full mt-2 w-[285px] -translate-x-1/2 translate-y-2 rounded-2xl border border-slate-200 bg-white p-2 opacity-0 shadow-[0_20px_50px_rgba(15,23,42,0.12)] transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
 
               <Link
-                href="/qrbuddy"
+                href="/#modules"
                 className="flex gap-3 rounded-xl p-3 transition hover:bg-slate-50"
               >
                 <Boxes className="mt-0.5 h-5 w-5 shrink-0 text-blue-600" />
@@ -230,7 +226,7 @@ export function Header() {
               </Link>
 
               <Link
-                href="/qrbuddy#modules"
+                href="/#modules"
                 className="mt-1 block rounded-xl px-3 py-2 text-center text-[12px] font-bold text-blue-600 transition hover:bg-blue-50"
               >
                 View all modules →

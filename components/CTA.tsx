@@ -9,7 +9,7 @@ export function CTA({
 }) {
   return (
     <div className="border-b border-white/10">
-        <div className="mx-auto max-w-[1180px] px-5 py-14 sm:px-8 lg:px-0 lg:py-16">
+        <div className="mx-auto max-w-[1280px] px-5 py-14 sm:px-8 lg:px-0 lg:py-16">
          <div className="flex flex-col items-start justify-between gap-7 rounded-[28px] bg-gradient-to-br from-[#0b2d4b] to-[#155eef] p-8 text-white md:flex-row md:items-center md:p-[52px]">
 
             <div className="max-w-2xl">

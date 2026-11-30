@@ -1,70 +1,73 @@
+
 import Link from "next/link";
+import Image from "next/image";
 import {
   Linkedin,
   Mail,
   MapPin,
   Phone,
+  ArrowRight,
+  ArrowUpRight,
+  MoveRight,
+  Sparkles,
+  Globe2,
 } from "lucide-react";
-import Image from "next/image";
 
 export function Footer() {
   return (
-    <footer className="bg-[#071525] text-white">
+    <footer className="relative isolate overflow-hidden bg-[#080b19] text-white">
 
-      {/* Main Footer */}
-      <div className="mx-auto max-w-[1180px] px-5 py-14 sm:px-8 lg:px-0 lg:py-16">
+      {/* BACKGROUND ATMOSPHERE */}
+      <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+        <div className="absolute -left-40 top-0 h-[500px] w-[500px] rounded-full bg-[#7652ff]/[0.13] blur-[140px]" />
+        <div className="absolute -right-40 top-40 h-[550px] w-[550px] rounded-full bg-[#155dfc]/[0.09] blur-[150px]" />
+        <div className="absolute bottom-0 left-1/3 h-[300px] w-[500px] rounded-full bg-[#7652ff]/[0.06] blur-[130px]" />
 
-        <div className="grid gap-12 lg:grid-cols-[1.5fr_repeat(4,1fr)]">
+        <div
+          className="absolute inset-0 opacity-[0.07]"
+          style={{
+            backgroundImage:
+              "radial-gradient(#ffffff 0.7px, transparent 0.7px)",
+            backgroundSize: "25px 25px",
+          }}
+        />
+      </div>
 
-          {/* Brand */}
-          <div className="max-w-sm">
+      <div className="mx-auto max-w-[1380px] px-5 sm:px-8 lg:px-12">
+
+        
+
+        {/* MAIN FOOTER */}
+        <div className="grid gap-12 border-b border-white/[0.09] py-16 lg:grid-cols-[1.45fr_repeat(4,1fr)] lg:gap-10 lg:py-20">
+
+          {/* BRAND COLUMN */}
+          <div className="max-w-[340px]">
 
             <Link
               href="/"
-              className="inline-flex items-center gap-3"
+              className="group inline-flex items-center gap-3"
             >
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white">
+              
                 <Image
-                  src="/logo.png"
-                  alt="Intellisia Technologies Logo"
-                  width={32}
-                  height={32}
+                  src= "/white logo.png"
+                  alt="QrBuddy logo"
+                  width={160}
+                  height={35}
+                  className="object-contain"
                 />
-              </div>
+              
 
-              <div>
-                <div className="text-[18px] font-extrabold tracking-[-0.02em]">
-                  Intellisia
-                </div>
-
-                <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-slate-500">
-                  Technologies
-                </div>
-              </div>
+              
             </Link>
 
-            <p className="mt-5 text-sm leading-6 text-slate-400">
-              Intellisia Technologies builds digital solutions that help
-              organizations simplify operations, connect workflows and
-              improve accountability, visibility and performance.
+            <p className="mt-6 text-[13px] leading-[1.6] text-slate-400">
+              Qrbuddy helps organisations streamline operations, simplify workflows and improve accountability through one connected platform. From helpdesk and asset management to audits and compliance, bring every process together with greater visibility and control.
             </p>
 
-            {/* Trust */}
-            <div className="mt-6 flex flex-wrap gap-2">
-              <span className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-slate-400">
-                Workflow-driven
-              </span>
+            {/* QRBUDDY BRAND LINK */}
+            
 
-              <span className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-slate-400">
-                Data-driven
-              </span>
-
-              <span className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[10px] font-semibold text-slate-400">
-                Scalable
-              </span>
-            </div>
-
-            {/* Social */}
+            {/* SOCIAL LINKS */}
             <div className="mt-7 flex items-center gap-2">
 
               <a
@@ -72,179 +75,154 @@ export function Footer() {
                 aria-label="Intellisia Technologies on LinkedIn"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="grid h-9 w-9 place-items-center rounded-lg border border-white/10 text-slate-400 transition hover:border-blue-500/40 hover:bg-blue-500/10 hover:text-blue-400"
+                className="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/[0.035] text-slate-400 transition-all duration-300 hover:-translate-y-1 hover:border-[#7652ff]/50 hover:bg-[#7652ff]/15 hover:text-white"
               >
-                <Linkedin size={15} />
+                <Linkedin size={16} />
               </a>
 
               <a
-                href="mailto:info@intellisiatechnologies.com"
+                href="mailto:info@https://resources.qrbuddy.in"
                 aria-label="Email Intellisia Technologies"
-                className="grid h-9 w-9 place-items-center rounded-lg border border-white/10 text-slate-400 transition hover:border-blue-500/40 hover:bg-blue-500/10 hover:text-blue-400"
+                className="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/[0.035] text-slate-400 transition-all duration-300 hover:-translate-y-1 hover:border-[#7652ff]/50 hover:bg-[#7652ff]/15 hover:text-white"
               >
-                <Mail size={15} />
+                <Mail size={16} />
               </a>
 
             </div>
           </div>
 
-          {/* Company */}
+          {/* COMPANY */}
           <FooterColumn title="Company">
-
-            <FooterLink href="/about-us">
-              About Us
-            </FooterLink>
-
-            <FooterLink href="/operational-excellence">
-              Operational Excellence
-            </FooterLink>
-
-            <FooterLink href="/contact">
-              Contact Us
-            </FooterLink>
-
-            <FooterLink href="/contact">
-              Request a Walkthrough
-            </FooterLink>
-
+            <FooterLink href="/about-us">About Us</FooterLink>
+            <FooterLink href="/operational-excellence">Operational Excellence</FooterLink>
+            <FooterLink href="/contact">Contact Us</FooterLink>
+            <FooterLink href="/contact">Request a Walkthrough</FooterLink>
           </FooterColumn>
 
-          {/* Qrbuddy */}
-          <FooterColumn title="Qrbuddy">
-
-            <FooterLink href="/qrbuddy">
-              Qrbuddy Overview
-            </FooterLink>
-
-            <FooterLink href="/#modules">
-              All Modules
-            </FooterLink>
-
-            <FooterLink href="/modules/helpdesk">
-              Helpdesk Management
-            </FooterLink>
-
-            <FooterLink href="/modules/asset-management">
-              Asset Management
-            </FooterLink>
-
-            <FooterLink href="/modules/compliance-management">
-              Compliance Management
-            </FooterLink>
-
-            <FooterLink href="/modules/audit-management">
-              Audit Management
-            </FooterLink>
-
+          {/* QRBUDDY */}
+          <FooterColumn title="Qrbuddy Platform">
+            <FooterLink href="/#modules">Platform Overview</FooterLink>
+            <FooterLink href="/#modules">All Modules</FooterLink>
+            <FooterLink href="/modules/helpdesk">Helpdesk Management</FooterLink>
+            <FooterLink href="/modules/asset-management">Asset Management</FooterLink>
+            <FooterLink href="/modules/compliance-management">Compliance Management</FooterLink>
+            <FooterLink href="/modules/audit-management">Audit Management</FooterLink>
           </FooterColumn>
 
-          {/* Solutions */}
+          {/* SOLUTIONS */}
           <FooterColumn title="Solutions">
-
-            <FooterLink href="/hospital-operations">
-              Healthcare Operations
-            </FooterLink>
-
-            <FooterLink href="/#use-cases">
-              Use Cases
-            </FooterLink>
-
-            <FooterLink href="/modules/checklist-management">
-              Workflow & Checklists
-            </FooterLink>
-
-            <FooterLink href="/modules/feedback-management">
-              Feedback Management
-            </FooterLink>
-
-            <FooterLink href="/modules/order-management">
-              Order Management
-            </FooterLink>
-
+            <FooterLink href="/hospital-operations">Healthcare Operations</FooterLink>
+            <FooterLink href="/#use-cases">Use Cases</FooterLink>
+            <FooterLink href="/modules/checklist-management">Workflow & Checklists</FooterLink>
+            <FooterLink href="/modules/feedback-management">Feedback Management</FooterLink>
+            <FooterLink href="/modules/order-management">Order Management</FooterLink>
           </FooterColumn>
 
-          {/* Resources */}
-          <FooterColumn title="Resources">
+          {/* RESOURCES + CONTACT */}
+          <div>
 
-            <FooterLink href="/blog">
-              Blog
-            </FooterLink>
+            <FooterColumn title="Resources">
+              <FooterLink href="/blog">Blog</FooterLink>
+              <FooterLink href="/faq">Frequently Asked Questions</FooterLink>
+            </FooterColumn>
 
-            <FooterLink href="/faq">
-              FAQ
-            </FooterLink>
+            {/* CONTACT DETAILS */}
+            <div className="mt-9 border-t border-white/10 pt-6">
 
-         
+              <h3 className="mb-5 text-[12px] font-extrabold uppercase tracking-[0.15em] text-white">
+                Get in touch
+              </h3>
 
-            {/* Contact */}
-            <div className="mt-5 space-y-3 border-t border-white/10 pt-5">
+              <div className="space-y-4">
 
-              <a
-                href="mailto:info@intellisiatechnologies.com"
-                className="flex items-start gap-2 text-[11px] leading-5 text-slate-400 transition hover:text-white"
-              >
-                <Mail
-                  size={14}
-                  className="mt-0.5 shrink-0 text-blue-400"
-                />
+                <a
+                  href="mailto:info@https://resources.qrbuddy.in"
+                  className="group flex items-start gap-3 text-[11px] leading-5 text-slate-400 transition hover:text-white"
+                >
+                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-white/10 bg-white/[0.035] text-[#9d8aff] transition group-hover:border-[#7652ff]/40 group-hover:bg-[#7652ff]/15">
+                    <Mail size={14} />
+                  </span>
+                  <span className="break-all pt-1">
+                    info@https://resources.qrbuddy.in
+                  </span>
+                </a>
 
-                <span>
-                  info@intellisiatechnologies.com
-                </span>
-              </a>
+                <a
+                  href="tel:+917210000700"
+                  className="group flex items-start gap-3 text-[11px] leading-5 text-slate-400 transition hover:text-white"
+                >
+                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-white/10 bg-white/[0.035] text-[#9d8aff] transition group-hover:border-[#7652ff]/40 group-hover:bg-[#7652ff]/15">
+                    <Phone size={14} />
+                  </span>
+                  <span className="pt-1">
+                    +91 72100 00700
+                  </span>
+                </a>
 
-              <a
-                href="tel:+917210000700"
-                className="flex items-start gap-2 text-[11px] leading-5 text-slate-400 transition hover:text-white"
-              >
-                <Phone
-                  size={14}
-                  className="mt-0.5 shrink-0 text-blue-400"
-                />
+                <div className="flex items-start gap-3 text-[11px] leading-5 text-slate-400">
+                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-white/10 bg-white/[0.035] text-[#9d8aff]">
+                    <MapPin size={14} />
+                  </span>
+                  <span className="pt-1">
+                    India
+                  </span>
+                </div>
 
-                <span>
-                  +91 72100 00700
-                </span>
-              </a>
-
+              </div>
             </div>
-
-          </FooterColumn>
-
+          </div>
         </div>
 
-        {/* Bottom */}
-        <div className="mt-14 flex flex-col gap-4 border-t border-white/10 pt-6 text-[11px] text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        {/* BOTTOM BAR */}
+        <div className="flex flex-col gap-6 py-7 sm:flex-row sm:items-center sm:justify-between">
 
-          <p>
-            © {new Date().getFullYear()} Intellisia Technologies.
-            All rights reserved.
-          </p>
+          <div className="flex flex-col gap-1">
+            <p className="text-[11px] font-medium text-slate-400">
+              © {new Date().getFullYear()} Intellisia Technologies.
+              All rights reserved.
+            </p>
 
-          <div className="flex flex-wrap gap-5">
+            <p className="text-[10px] text-slate-600">
+              Powered by innovation. Built for better operations.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
 
             <Link
               href="/privacy-policy"
-              className="transition hover:text-white"
+              className="text-[10px] font-medium text-slate-500 transition hover:text-white"
             >
               Privacy Policy
             </Link>
 
             <Link
               href="/terms-conditions"
-              className="transition hover:text-white"
+              className="text-[10px] font-medium text-slate-500 transition hover:text-white"
             >
               Terms & Conditions
             </Link>
 
-          </div>
+            <Link
+              href="/contact"
+              className="group inline-flex items-center gap-1.5 text-[10px] font-bold text-[#a995ff] transition hover:text-white"
+            >
+              Let's talk
+              <MoveRight
+                size={13}
+                className="transition-transform group-hover:translate-x-1"
+              />
+            </Link>
 
+          </div>
         </div>
 
       </div>
     </footer>
   );
 }
+
+/* FOOTER COLUMN */
 
 function FooterColumn({
   title,
@@ -255,16 +233,18 @@ function FooterColumn({
 }) {
   return (
     <div>
-      <h3 className="text-[11px] font-bold uppercase tracking-[0.14em] text-white">
+      <h3 className="text-[14px] font-bold uppercase text-white">
         {title}
       </h3>
 
-      <div className="mt-5 flex flex-col gap-3">
+      <div className="mt-6 flex flex-col gap-4">
         {children}
       </div>
     </div>
   );
 }
+
+/* FOOTER LINK */
 
 function FooterLink({
   href,
@@ -276,9 +256,13 @@ function FooterLink({
   return (
     <Link
       href={href}
-      className="w-fit text-[12px] font-medium text-slate-400 transition hover:translate-x-0.5 hover:text-white"
+      className="group flex w-fit items-center gap-1.5 text-[13px] font-medium text-slate-400 transition-all duration-300 hover:translate-x-1 hover:text-white"
     >
-      {children}
+      <span>{children}</span>
+      <ArrowUpRight
+        size={11}
+        className="opacity-0 transition-all duration-300 group-hover:opacity-60"
+      />
     </Link>
   );
 }

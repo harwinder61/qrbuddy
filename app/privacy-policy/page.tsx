@@ -656,10 +656,10 @@ export default function PrivacyPolicyPage() {
                     {/* Replace with your actual privacy email */}
 
                     <a
-                      href="mailto:info@intellisiatechnologies.com"
+                      href="mailto:info@https://resources.qrbuddy.in"
                       className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-blue-600 hover:text-blue-700"
                     >
-                      info@intellisiatechnologies.com
+                      info@https://resources.qrbuddy.in
                       <ArrowRight className="h-4 w-4" />
                     </a>
 

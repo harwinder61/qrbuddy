@@ -238,7 +238,7 @@ export default function FAQPage() {
         <div className="absolute left-1/2 top-[-160px] h-[430px] w-[760px] -translate-x-1/2 rounded-full bg-[#dcecff]/40 blur-3xl" />
 
         <div className="relative mx-auto w-[calc(100%-28px)] max-w-[1000px] md:w-[calc(100%-40px)]">
-          <div className="mb-8 text-[13px] text-[#738495]">
+          {/* <div className="mb-8 text-[13px] text-[#738495]">
             <Link
               href="/"
               className="transition hover:text-[#155eef]"
@@ -246,7 +246,7 @@ export default function FAQPage() {
               Home
             </Link>{" "}
             / FAQ
-          </div>
+          </div> */}
 
           <div className="text-center">
             <span className="inline-flex items-center gap-2 rounded-full border border-[#cfe0ee] bg-white px-3.5 py-2 text-[11px] font-bold uppercase tracking-[0.1em] text-[#15519d] shadow-sm">

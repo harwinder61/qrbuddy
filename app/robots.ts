@@ -1,1 +1,17 @@
-import type { MetadataRoute } from 'next'; export default function robots(): MetadataRoute.Robots{return {rules:{userAgent:'*',allow:'/'},sitemap:'https://www.intellisiatechnologies.com/sitemap.xml'}}
+
+import type { MetadataRoute } from "next";
+
+const SITE_URL = "https://resources.qrbuddy.in";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+      },
+    ],
+    sitemap: `${SITE_URL}/sitemap.xml`,
+    host: SITE_URL,
+  };
+}
