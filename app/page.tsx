@@ -646,50 +646,66 @@ function DashboardPreview() {
 export default function Home() {
   return (
     <>
-      {/* STRUCTURED DATA */}
+      
+{/* STRUCTURED DATA */}
 
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          name: "Intellisia Technologies",
-          url: "https://www.https://resources.qrbuddy.in",
-          logo: "https://www.https://resources.qrbuddy.in/logo.png",
-          description:
-            "Intellisia Technologies develops operational software that helps organizations connect workflows, accountability, evidence and continuous improvement.",
-          sameAs: ["https://www.https://resources.qrbuddy.in"],
-        }}
-      />
+<JsonLd
+  data={{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://resources.qrbuddy.in/#organization",
+    name: "QRBuddy",
+    url: "https://resources.qrbuddy.in/",
+    logo: {
+      "@type": "ImageObject",
+      url: "https://resources.qrbuddy.in/logo.png",
+    },
+    description:
+      "QRBuddy is a hospital operational excellence platform and digital operating layer that connects people, processes, assets, SOPs, audits, compliance and operational workflows.",
+    parentOrganization: {
+      "@type": "Organization",
+      name: "Intellisia Technologies",
+    },
+  }}
+/>
 
-      <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "SoftwareApplication",
-          name: "Qrbuddy",
-          applicationCategory: "BusinessApplication",
-          applicationSubCategory: "Operations Management Software",
-          operatingSystem: "Web",
-          url: "https://qrbuddy.in",
-          description:
-            "Qrbuddy is an operational control platform that connects requests, workflows, SOPs, assets, audits, compliance, feedback and performance in one connected system for organizations across industries.",
-          provider: {
-            "@type": "Organization",
-            name: "Intellisia Technologies",
-            url: "https://www.https://resources.qrbuddy.in",
-          },
-          featureList: [
-            "Helpdesk Management",
-            "Checklist Management",
-            "Asset Management",
-            "Feedback Management",
-            "Audit Management",
-            "Gatepass Management",
-            "Order Management",
-            "Compliance Management",
-            "Legal Case Management",
-          ],
-        }}
-      />
+<JsonLd
+  data={{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://resources.qrbuddy.in/#software",
+    name: "QRBuddy",
+    alternateName: "QRBuddy Hospital Operational Excellence Platform",
+    applicationCategory: "BusinessApplication",
+    applicationSubCategory:
+      "Hospital Operations Management Software",
+    operatingSystem: "Web",
+    url: "https://resources.qrbuddy.in/",
+    description:
+      "QRBuddy is a hospital operational excellence platform and digital operating layer that connects people, processes, assets, SOPs, audits, compliance and operational activities into measurable workflows. Its operating model follows Request, Assign, Execute, Verify and Improve.",
+    publisher: {
+      "@id": "https://resources.qrbuddy.in/#organization",
+    },
+    featureList: [
+      "Helpdesk Management",
+      "Checklist Management",
+      "Asset Management",
+      "Feedback Management",
+      "Audit Management",
+      "Gatepass Management",
+      "F&B Order Management",
+      "Compliance Management",
+      "Legal Case Management",
+      "Operational Workflow Management",
+      "Management Command Centre",
+    ],
+    audience: {
+      "@type": "BusinessAudience",
+      audienceType: "Hospitals and healthcare organizations",
+    },
+  }}
+/>
+
 
       {/* HERO SECTION */}
 
@@ -713,7 +729,7 @@ export default function Home() {
             <h1 className="mx-auto max-w-[1000px] text-[clamp(40px,6vw,76px)] font-extrabold leading-[1.02] tracking-[-0.07em] text-[#17152b]">
               One operations platform.
               <br />
-              <span className="bg-gradient-to-r from-[#155dfc] via-[#3e5eee] to-[#8878ff] bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#155dfc] via-[#3e5eee] to-[#155dfc] bg-clip-text text-transparent">
                 Every workflow, SOP and audit.
               </span>
             </h1>
@@ -742,26 +758,31 @@ export default function Home() {
               </Link>
             </div>
 
-            {/* TRUST METRICS */}
-            <div className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-5 sm:gap-x-12">
-              {[
-                { value: "40+", label: "Live organisations" },
-                { value: "10,00,000+", label: "QR scans" },
-                { value: "15+", label: "Cities Served" },
-              ].map((item) => (
-                <div
-                  key={item.label}
-                  className="flex items-center gap-2.5 text-left"
-                >
-                  <span className="text-[18px] font-black tracking-[-0.06em] text-[#155dfc] sm:text-[20px]">
-                    {item.value}
-                  </span>
-                  <span className="max-w-[200px] text-[14px] font-semibold leading-[1.5] text-[#697087] sm:text-[14px]">
-                    {item.label}
-                  </span>
-                </div>
-              ))}
-            </div>
+           
+{/* TRUST METRICS */}
+<div className="mt-10 grid grid-cols-3 items-center gap-2 sm:gap-0">
+
+  {[
+    { value: "40+", label: "Live organisations" },
+    { value: "10,00,000+", label: "QR scans" },
+    { value: "15+", label: "Cities Served" },
+  ].map((item) => (
+    <div
+      key={item.label}
+      className="flex min-w-0 flex-col items-center justify-center gap-1.5 text-center sm:flex-row sm:gap-2.5 sm:text-left"
+    >
+      <span className="whitespace-nowrap text-[15px] font-black tracking-[-0.06em] text-[#155dfc] sm:text-[20px]">
+        {item.value}
+      </span>
+
+      <span className="text-[12px] font-semibold leading-tight text-[#697087] sm:text-[14px]">
+        {item.label}
+      </span>
+    </div>
+  ))}
+
+</div>
+
           </div>
 
           {/* DASHBOARD BELOW CONTENT */}
@@ -772,27 +793,7 @@ export default function Home() {
           </div>
         </div>
 
-        {/* METRICS STRIP */}
-        {/* <div className="mx-auto mt-8 max-w-[1450px] border-t border-[#ded9ed] px-5 py-7 sm:mt-12 sm:px-8 md:py-8 lg:px-12">
-    <div className="grid grid-cols-2 gap-x-5 gap-y-6 md:grid-cols-4 md:gap-5">
-      {metrics.map((item, index) => (
-        <div
-          key={item.label}
-          className={`flex items-center gap-3 ${
-            index !== 0 ? "md:border-l md:border-[#e3deed] md:pl-6" : ""
-          }`}
-        >
-          <span className="text-[29px] font-black tracking-[-0.06em] text-[#5835d9] md:text-[36px]">
-            {item.value}
-          </span>
-
-          <span className="max-w-[120px] text-[11px] leading-5 text-[#626a80] md:text-[13px]">
-            {item.label}
-          </span>
-        </div>
-      ))}
-    </div>
-  </div> */}
+        
       </section>
 
       {/* OPERATIONAL SERVICES TICKER */}

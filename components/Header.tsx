@@ -411,22 +411,7 @@ export function Header() {
                 </div>
               </Link>
 
-              <Link
-                href="/faq"
-                className="flex gap-3 rounded-xl p-3 transition hover:bg-slate-50"
-              >
-                <BookOpen className="mt-0.5 h-5 w-5 shrink-0 text-blue-600" />
-
-                <div>
-                  <div className="text-[13px] font-bold text-slate-800">
-                    FAQs
-                  </div>
-
-                  <div className="mt-1 text-[11px] leading-5 text-slate-500">
-                    Find answers about Qrbuddy and its capabilities.
-                  </div>
-                </div>
-              </Link>
+              
 
               <Link
                 href="/contact"
@@ -559,7 +544,7 @@ export function Header() {
                 </Link>
 
                 <Link
-                  href="/solutions/service-operations"
+                  href="/service-operations"
                   onClick={closeMobile}
                   className="flex gap-3 rounded-xl px-3 py-3"
                 >
@@ -576,7 +561,7 @@ export function Header() {
                 </Link>
 
                 <Link
-                  href="/solutions/facility-management"
+                  href="/facility-management"
                   onClick={closeMobile}
                   className="flex gap-3 rounded-xl px-3 py-3"
                 >
@@ -593,7 +578,7 @@ export function Header() {
                 </Link>
 
                 <Link
-                  href="/solutions/compliance"
+                  href="/compliance"
                   onClick={closeMobile}
                   className="flex gap-3 rounded-xl px-3 py-3"
                 >
@@ -613,7 +598,7 @@ export function Header() {
 
             {/* Modules */}
             <Link
-              href="/qrbuddy"
+              href="/#modules"
               onClick={closeMobile}
               className="flex items-center justify-between border-b border-slate-100 py-3.5 text-sm font-semibold text-slate-700"
             >
@@ -662,13 +647,7 @@ export function Header() {
                   Education
                 </Link>
 
-                <Link
-                  href="/industries/facilities-management"
-                  onClick={closeMobile}
-                  className="rounded-xl px-3 py-3 text-sm font-semibold text-slate-700 hover:bg-slate-50"
-                >
-                  Facilities
-                </Link>
+               
 
                 <Link
                   href="/industries/real-estate"
@@ -722,22 +701,7 @@ export function Header() {
                   </div>
                 </Link>
 
-                <Link
-                  href="/faq"
-                  onClick={closeMobile}
-                  className="flex gap-3 rounded-xl px-3 py-3"
-                >
-                  <BookOpen className="h-5 w-5 shrink-0 text-blue-600" />
-
-                  <div>
-                    <div className="text-sm font-bold text-slate-800">
-                      FAQs
-                    </div>
-                    <div className="mt-1 text-xs text-slate-500">
-                      Answers about Qrbuddy.
-                    </div>
-                  </div>
-                </Link>
+                
 
                 <Link
                   href="/contact"
