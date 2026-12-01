@@ -81,7 +81,7 @@ export function Footer() {
               </a>
 
               <a
-                href="mailto:info@https://resources.qrbuddy.in"
+                href="mailto:info@intellisiatechnologies.com"
                 aria-label="Email Intellisia Technologies"
                 className="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/[0.035] text-slate-400 transition-all duration-300 hover:-translate-y-1 hover:border-[#7652ff]/50 hover:bg-[#7652ff]/15 hover:text-white"
               >
@@ -136,14 +136,14 @@ export function Footer() {
               <div className="space-y-4">
 
                 <a
-                  href="mailto:info@https://resources.qrbuddy.in"
+                  href="mailto:info@intellisiatechnologies.com"
                   className="group flex items-start gap-3 text-[11px] leading-5 text-slate-400 transition hover:text-white"
                 >
                   <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-white/10 bg-white/[0.035] text-[#9d8aff] transition group-hover:border-[#7652ff]/40 group-hover:bg-[#7652ff]/15">
                     <Mail size={14} />
                   </span>
                   <span className="break-all pt-1">
-                    info@https://resources.qrbuddy.in
+                    info@intellisiatechnologies.com
                   </span>
                 </a>
 

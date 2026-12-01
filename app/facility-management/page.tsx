@@ -28,7 +28,7 @@ import {
 } from "lucide-react";
 import { CTA } from "@/components/CTA";
 
-const SITE_URL = "https://qrbuddy.in";
+const SITE_URL = "https://resources.qrbuddy.in";
 const PAGE_URL = `${SITE_URL}/facility-management`;
 
 export const metadata: Metadata = {

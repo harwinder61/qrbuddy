@@ -22,7 +22,7 @@ import {
   Zap,
 } from "lucide-react";
 
-const SITE_URL = "https://qrbuddy.in";
+const SITE_URL = "https://resources.qrbuddy.in";
 
 export const metadata: Metadata = {
   title: "Industries We Serve | QR-Based Operations Management Software | QRBuddy",

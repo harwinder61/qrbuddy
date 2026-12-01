@@ -400,7 +400,7 @@ export default async function ModulePage({
           provider: {
             "@type": "Organization",
             name: "Intellisia Technologies",
-            url: "https://www.https://resources.qrbuddy.in",
+            url: "https://resources.qrbuddy.in",
           },
           featureList: modules.map((module) => module.name),
         }}

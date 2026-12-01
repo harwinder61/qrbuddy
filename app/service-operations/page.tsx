@@ -49,13 +49,13 @@ export const metadata: Metadata = {
     "operational efficiency software",
   ],
   alternates: {
-    canonical: "https://qrbuddy.in/service-operations",
+    canonical: "https://resources.qrbuddy.in/service-operations",
   },
   openGraph: {
     title: "Service Operations Management | Qrbuddy",
     description:
       "Connect service requests, teams, workflows and performance with one intelligent service operations platform.",
-    url: "https://qrbuddy.in/service-operations",
+    url: "https://resources.qrbuddy.in/service-operations",
     siteName: "Qrbuddy",
     type: "website",
   },
